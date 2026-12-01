@@ -106,51 +106,38 @@ second scan of the same price date archives the first instead of deleting it.
 12. **USD facts only** until there is an FX layer; non-USD reporters stay
     unscored.
 
-## Open items for the December review (target: first days of December)
+## Open items for the January review (target: first days of January)
 
-Updated 2026-11-24. Sources: `journal/review-2026-11.md` (agenda and
-addenda) and `journal/review-2026-10.md`. The October open items were all handled in those reviews.
+Updated 2026-12-01. Source: `journal/review-2026-12.md` (agenda at the end).
+The December agenda was worked through in that review.
 
-1. **First 63-day maturity.** Scan 2026-08-31 matures on the first scan
-   after 2026-11-26 (Thanksgiving week, so about Nov 27 to 30). Report the
-   decile spread, bootstrap p-value and factor ICs at 63d. Still roughly one
-   independent observation; say so.
-2. **IFRS vs US-GAAP cohort.** IFRS names have 21-day outcomes from about
-   2026-11-17. Measure factor IC separately for each cohort.
-3. **Momentum IC reversal** (-0.16 on October formations). Record whether it
-   persists or reverts. Do not react.
-4. **Confirm the cloud runs on clean labels.** Every scan should have
-   `scan_date == price_asof`, no weekend or duplicate labels, no missing SPY
-   prints, and no "cut back" warnings. Note: the cron says 03:00 UTC
-   Tue-Sat, but GitHub has been starting the job at about 09:40-11:40 UTC.
-   That is still before the US open (14:30 UTC); if starts drift past it,
-   the scan would record intraday prices.
-5. **Dropout marking.** Holdings that leave the scan universe are marked at
-   a live quote taken when the job runs. Consider marking them at the
-   scan's price date instead, so a late or manual run cannot record an
-   intraday price.
-6. **Monthly review trades.** Automate `track_portfolio.py --review` in the
-   workflow, or keep it an operator step (open since October).
-7. **FX layer.** About 90 non-USD reporters (42 CAD, 21 EUR) stay unscored.
-   Decide whether an FX layer is worth building (open since October).
+1. **Second strikes:** VSH (core), MAAS and CBL (Hyper-Aggressive) sell if
+   still out of range.
+2. **January rotations** fire on the first 2027 scan: Ritual, Reversal,
+   Monkey, and Insider for Q1. Check the trades and new holdings.
+3. **63-day results for September formations.** The first one (Aug 31) was
+   +5.41% (p < 0.001). Still about one independent observation.
+4. **Momentum** was negative on every October formation (21-day IC −0.16
+   to −0.09). Does it persist into November formations? Record, do not
+   react.
+5. **IFRS vs US-GAAP ICs** with more windows (December: comparable value,
+   slightly negative IFRS quality on ~94 names).
+6. **Scored-count drift:** 3,468 (Aug) to 3,332 (Nov). Find which filter
+   drops names.
+7. **Decide proposal A** (mark dropouts at the scan's price date; evidence:
+   THM re-marked at a later close on 2026-12-01). Then revisit automating
+   `track_portfolio.py --review`.
+8. **Run start times:** recent runs start 10:40-13:25 UTC. Flag any scan
+   from a run that started after the US open (14:30 UTC).
+9. **FX layer:** deferred; about 90 non-USD reporters stay unscored.
 
 Context for reading the record (no action needed):
 
-- 2026-10-16 is now scan 48 (true close), scored the night before IFRS
-  support shipped, so its ranks are the v0.2.1 model's. The 2026-10-16
-  portfolio snapshots still carry intraday marks from the Oct 17 re-run.
-- 21-day record after the dedupe: 31 matured scans, mean top-decile spread
-  +1.57%, 21 positive.
-
-Done since the November review:
-
-- Proposals A (total return) and B (split-adjusted issuance) shipped as
-  v0.3 on 2026-11-05.
-- Relabel and dedupe applied on 2026-11-24 (commit 69831d6,
-  `scripts/2026-11_dedupe_and_relabel_by_price_asof.py`): scans 27, 35, 53
-  and 60 archived as duplicate days, scan 48 canonical for Oct 16 in place
-  of intraday scan 47, 17 scans relabelled. Every scan label now equals its
-  price date.
+- 2026-10-16 is scan 48 (true close), scored the night before IFRS support
+  shipped, so its ranks are the v0.2.1 model's. The 2026-10-16 portfolio
+  snapshots still carry intraday marks from the Oct 17 re-run.
+- 21-day record at 2026-11-27: 36 matured scans, mean spread +1.32%, 22
+  positive (September 19 of 19, October 2 of 16).
 
 ## How to run the monthly review
 
