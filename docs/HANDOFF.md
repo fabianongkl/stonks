@@ -93,8 +93,9 @@ second scan of the same price date archives the first instead of deleting it.
 7. **Price date drives the arithmetic.** `scans.price_asof` sets every window
    and horizon; scan labels equal it. Pick the latest scan by
    `scan_date DESC`, never `MAX(scan_id)` (ids follow insertion order).
-8. **Never run a scan, `track_portfolio.py` or any live-price step locally
-   during the US session** (14:30-21:00 UTC). It records intraday prices.
+8. **Never run a scan locally during the US session** (14:30-21:00 UTC):
+   it records intraday prices. Since v0.3.1, `track_portfolio.py` marks
+   dropouts at the scan's price-date close, so it is safe at any time.
 9. **Factor completeness gate**: a factor counts only if at least half its
    metrics are present. Use `factors.eligible_mask()`, never
    `n_factors == 4`.
@@ -124,9 +125,9 @@ The December agenda was worked through in that review.
    slightly negative IFRS quality on ~94 names).
 6. **Scored-count drift:** 3,468 (Aug) to 3,332 (Nov). Find which filter
    drops names.
-7. **Decide proposal A** (mark dropouts at the scan's price date; evidence:
-   THM re-marked at a later close on 2026-12-01). Then revisit automating
-   `track_portfolio.py --review`.
+7. **Automate `track_portfolio.py --review`?** Proposal A shipped
+   2026-12-01 (v0.3.1: dropouts marked at the scan's price-date close), so
+   a scheduled review no longer depends on when it runs.
 8. **Run start times:** recent runs start 10:40-13:25 UTC. Flag any scan
    from a run that started after the US open (14:30 UTC).
 9. **FX layer:** deferred; about 90 non-USD reporters stay unscored.

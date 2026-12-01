@@ -254,6 +254,15 @@ no results were harmed in the making of these changes):
   treated as missing instead of producing an absurd value score.
 - Bootstrap p-values on every matured-scan evaluation.
 
+**v0.3.1 (2026-12-01)**, December review proposal A
+(`journal/review-2026-12.md`): a book holding that has left the scan
+universe is marked at its close on the scan's price date (`price_asof`;
+the last earlier close if that day has no bar), not at a live quote taken
+whenever the job runs. Every snapshot is now reproducible: re-running
+`track_portfolio.py` on the same scan gives identical values. No recorded
+value changed; the cloud runs had been taking their live quote after the
+close of the scan's own day.
+
 **v0.3 (2026-11-05)**, decisions on November review proposals A and B
 (`journal/review-2026-11.md`, addendum):
 - **Total-return accounting.** Forward returns, factor ICs, the decile

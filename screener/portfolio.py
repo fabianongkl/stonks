@@ -377,56 +377,77 @@ def book_ranked(scores: pd.DataFrame, book: str) -> pd.DataFrame:
     return full
 
 
-def live_prices(symbols: list[str]) -> dict[str, float]:
-    """Last traded price for symbols that have fallen OUT of the scan
-    universe (below the price/liquidity floors, or delisted).
+def closes_asof(symbols: list[str], asof: str) -> dict[str, tuple[str, float]]:
+    """symbol -> (date, close) on the scan's price date, for symbols that
+    have fallen OUT of the scan universe (below the price/liquidity floors,
+    or delisted).  Falls back to the last close before `asof` when that day
+    has no bar.
 
     Without this, such a holding is frozen at its last scanned price and the
     book silently overstates (or understates) its value — found 2026-10-17
     with SABR carried at $2.12 while it actually traded at $1.70.  A stock
     leaving our *screening* universe does not stop trading in the market.
+
+    Until 2026-12 this took a LIVE quote (the last bar whenever the job ran),
+    so a snapshot's value depended on when it was taken: re-running
+    track_portfolio.py on 2026-12-01 re-marked THM at the Nov 30 close on
+    the Nov 27 snapshot, and a run during US hours would record an intraday
+    price (December review, proposal A).  Pinning the close to the scan's
+    price date makes every snapshot reproducible.  "Close" is split-adjusted
+    but not dividend-adjusted: the price the stock actually closed at.
     """
     if not symbols:
         return {}
-    out: dict[str, float] = {}
+    out: dict[str, tuple[str, float]] = {}
+    end = (pd.Timestamp(asof) + pd.Timedelta(days=1)).date().isoformat()
+    start = (pd.Timestamp(asof) - pd.Timedelta(days=14)).date().isoformat()
     try:
         import yfinance as yf
-        raw = yf.download(tickers=symbols, period="5d", auto_adjust=True,
-                          progress=False, group_by="ticker", threads=True)
+        raw = yf.download(tickers=symbols, start=start, end=end,
+                          auto_adjust=False, progress=False,
+                          group_by="ticker", threads=True)
         if raw is None or raw.empty:
             return out
         for sym in symbols:
             try:
                 sub = raw[sym] if isinstance(raw.columns, pd.MultiIndex) else raw
                 s = sub["Close"].dropna()
+                s = s[s.index.strftime("%Y-%m-%d") <= asof]
                 if len(s):
-                    out[sym] = float(s.iloc[-1])
+                    out[sym] = (s.index[-1].strftime("%Y-%m-%d"), float(s.iloc[-1]))
             except Exception:
                 continue
     except Exception as e:
-        log.warning("live price fetch failed: %s", e)
+        log.warning("dropout price fetch failed: %s", e)
     return out
 
 
 def _price_map(conn, book: str, scores: pd.DataFrame) -> dict[str, float]:
-    """symbol -> best available price for this book's holdings: the latest
-    scan first, then a live quote for anything that dropped out."""
+    """symbol -> price for this book's holdings on the latest scan's price
+    date: the scan's own close first, then that day's market close for
+    anything that dropped out of the scan."""
     px = scores.set_index("symbol")["close"].to_dict()
     held = holdings(conn, book)["symbol"].tolist()
     missing = [s for s in held if s not in px or pd.isna(px.get(s))]
     if missing:
-        live = live_prices(missing)
+        row = conn.execute(
+            "SELECT COALESCE(price_asof, scan_date) FROM scans "
+            "ORDER BY scan_date DESC, scan_id DESC LIMIT 1").fetchone()
+        asof = row[0]
+        closes = closes_asof(missing, asof)
         for s in missing:
-            if s in live:
-                px[s] = live[s]
+            if s in closes:
+                d, p = closes[s]
+                px[s] = p
+                note = "" if d == asof else f" (no bar on {asof}; last close {d})"
                 log.info("[%s] %s is outside the scan universe — marked at "
-                         "live price $%.2f", book, s, live[s])
+                         "its %s close $%.2f%s", book, s, asof, p, note)
             else:
                 last = conn.execute(
                     "SELECT price FROM pf_txns WHERE book=? AND symbol=? AND side IN ('BUY','SELL') "
                     "ORDER BY txn_id DESC LIMIT 1", (book, s)).fetchone()
                 px[s] = float(last[0]) if last else 0.0
-                log.warning("[%s] %s has no live price (delisted?) — carried "
+                log.warning("[%s] %s has no close on or before the price date (delisted?) — carried "
                             "at last known $%.2f", book, s, px[s])
     return px
 
