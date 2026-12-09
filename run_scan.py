@@ -14,7 +14,9 @@ from __future__ import annotations
 import argparse
 import logging
 import sys
-from datetime import date
+from datetime import date, datetime
+from datetime import time as dtime
+from zoneinfo import ZoneInfo
 
 import numpy as np
 import pandas as pd
@@ -23,6 +25,19 @@ from screener import config, db, factors, learning, report, universe
 from screener.data import fundamentals, insider, prices, sectors
 
 log = logging.getLogger("scan")
+
+
+def drop_unfinished_bar(px: pd.DataFrame, ny_now: datetime) -> tuple[pd.DataFrame, bool]:
+    """Drop today's bar when it is not yet a close (weekday, before 16:15
+    New York time).  Returns the panel and whether anything was dropped."""
+    ny_today = ny_now.date().isoformat()
+    today_rows = px["date"].astype(str) == ny_today
+    if ny_now.weekday() < 5 and ny_now.time() < dtime(16, 15) and today_rows.any():
+        log.warning("Run started during the US session (%s New York): dropping "
+                    "%d unfinished %s bars", ny_now.strftime("%H:%M"),
+                    int(today_rows.sum()), ny_today)
+        return px[~today_rows], True
+    return px, False
 
 
 def main() -> int:
@@ -79,6 +94,14 @@ def main() -> int:
     if px.empty:
         log.error("No price data retrieved — aborting scan.")
         return 1
+    # US-session guard (2026-12-09).  GitHub started the 2026-12-01 job at
+    # 20:26 UTC, 34 minutes before the close: Yahoo served that day's
+    # UNFINISHED bar, the scan recorded intraday prices, and three outcomes
+    # maturing that day were evaluated on them.  Before 16:15 New York time
+    # on a weekday, today's bar is not a close: drop it, so the scan is priced
+    # on the last finished session.  (On early-close days this skips a
+    # finished bar; the next run picks the session up.)
+    px, unfinished = drop_unfinished_bar(px, datetime.now(ZoneInfo("America/New_York")))
     last_dates = px.groupby("symbol")["date"].max()
     scan_date_ = last_dates.mode().max()
     ahead = int((last_dates > scan_date_).sum())
@@ -88,6 +111,14 @@ def main() -> int:
                     ahead, scan_date_)
         px = px[px["date"] <= scan_date_]
     scan_label = str(scan_date_)
+    if unfinished and not args.sample:
+        with db.connect() as c0:
+            done = c0.execute("SELECT 1 FROM scans WHERE scan_date=?",
+                              (scan_label,)).fetchone()
+        if done:
+            log.warning("The last finished session (%s) is already scanned; "
+                        "nothing new to record. Exiting without a scan.", scan_label)
+            return 0
     if scan_label != today:
         log.info("Prices are as of %s (runner date %s); labelling scan %s",
                  scan_label, today, scan_label)
