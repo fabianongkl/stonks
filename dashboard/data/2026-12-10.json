@@ -1,0 +1,5457 @@
+{
+ "generated": "2026-12-11T19:06:34",
+ "scan_date": "2026-12-10",
+ "universe_size": 5247,
+ "scored_size": 3313,
+ "full_coverage": 2918,
+ "weights": {
+  "value": 0.25,
+  "quality": 0.3,
+  "momentum": 0.3,
+  "low_vol": 0.15
+ },
+ "picks": [
+  {
+   "rank": 1,
+   "symbol": "BSET",
+   "name": "Bassett Furniture Industries, Incorporated - Common Stock",
+   "sector": "Materials",
+   "close": 19.07,
+   "mcap": "$165.0M",
+   "composite": 1.03,
+   "factors": {
+    "value": 0.45,
+    "quality": 0.53,
+    "momentum": 2.06,
+    "low_vol": 0.93
+   },
+   "reasons": [],
+   "flags": [
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 2,
+   "symbol": "DAC",
+   "name": "Danaos Corporation Common Stock",
+   "sector": "Industrials",
+   "close": 150.91,
+   "mcap": "$2.8B",
+   "composite": 1.0,
+   "factors": {
+    "value": 1.18,
+    "quality": 0.59,
+    "momentum": 0.78,
+    "low_vol": 1.96
+   },
+   "reasons": [
+    "conservatively financed (low debt)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 3,
+   "symbol": "PAGP",
+   "name": "Plains GP Holdings, L.P. - Class A Shares representing limit",
+   "sector": "Industrials",
+   "close": 26.05,
+   "mcap": "$5.2B",
+   "composite": 0.99,
+   "factors": {
+    "value": 1.14,
+    "quality": 0.22,
+    "momentum": 0.7,
+    "low_vol": 2.84
+   },
+   "reasons": [
+    "conservatively financed (low debt)",
+    "trades steadily (low volatility)"
+   ],
+   "flags": [
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 4,
+   "symbol": "APLE",
+   "name": "Apple Hospitality REIT, Inc. Common Shares",
+   "sector": "Real Estate",
+   "close": 19.81,
+   "mcap": "$4.7B",
+   "composite": 0.98,
+   "factors": {
+    "value": 0.24,
+    "quality": 0.7,
+    "momentum": 2.16,
+    "low_vol": 0.43
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 5,
+   "symbol": "SHO",
+   "name": "Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc",
+   "sector": "Consumer Discretionary",
+   "close": 13.22,
+   "mcap": "$2.3B",
+   "composite": 0.98,
+   "factors": {
+    "value": 0.82,
+    "quality": 0.89,
+    "momentum": 0.56,
+    "low_vol": 2.27
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": [
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 6,
+   "symbol": "FLXS",
+   "name": "Flexsteel Industries, Inc. - Common Stock",
+   "sector": "Materials",
+   "close": 62.94,
+   "mcap": "$262.0M",
+   "composite": 0.98,
+   "factors": {
+    "value": 0.95,
+    "quality": 0.74,
+    "momentum": 1.68,
+    "low_vol": 0.1
+   },
+   "reasons": [
+    "conservatively financed (low debt)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 7,
+   "symbol": "EBF",
+   "name": "Ennis, Inc. Common Stock",
+   "sector": "Materials",
+   "close": 18.86,
+   "mcap": "$477.5M",
+   "composite": 0.95,
+   "factors": {
+    "value": 0.76,
+    "quality": 0.74,
+    "momentum": 0.66,
+    "low_vol": 2.28
+   },
+   "reasons": [
+    "priced low versus its book value",
+    "highly profitable on its assets",
+    "in a strong 12-month uptrend",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": [
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 8,
+   "symbol": "GSL",
+   "name": "Global Ship Lease Inc New Class A Common Shares",
+   "sector": "Industrials",
+   "close": 41.73,
+   "mcap": "$1.5B",
+   "composite": 0.94,
+   "factors": {
+    "value": 1.79,
+    "quality": 0.42,
+    "momentum": 0.45,
+    "low_vol": 1.57
+   },
+   "reasons": [
+    "priced low versus its book value",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 9,
+   "symbol": "GNE",
+   "name": "Genie Energy Ltd. Class B Common Stock Stock",
+   "sector": "Utilities",
+   "close": 19.05,
+   "mcap": "$500.6M",
+   "composite": 0.91,
+   "factors": {
+    "value": 0.91,
+    "quality": 0.73,
+    "momentum": 1.68,
+    "low_vol": -0.28
+   },
+   "reasons": [
+    "conservatively financed (low debt)"
+   ],
+   "flags": [
+    "very volatile",
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 10,
+   "symbol": "SAIC",
+   "name": "Science Applications International Corporation - Common Stoc",
+   "sector": "Technology",
+   "close": 164.67,
+   "mcap": "$6.9B",
+   "composite": 0.9,
+   "factors": {
+    "value": 0.88,
+    "quality": 0.52,
+    "momentum": 1.08,
+    "low_vol": 1.33
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "strong return on assets"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 11,
+   "symbol": "BDX",
+   "name": "Becton, Dickinson and Company Common Stock",
+   "sector": "Healthcare",
+   "close": 205.3,
+   "mcap": "$55.7B",
+   "composite": 0.89,
+   "factors": {
+    "value": 0.89,
+    "quality": 0.55,
+    "momentum": 0.7,
+    "low_vol": 2.0
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 12,
+   "symbol": "OSPN",
+   "name": "OneSpan Inc. - Common Stock",
+   "sector": "Technology",
+   "close": 25.15,
+   "mcap": "$927.9M",
+   "composite": 0.88,
+   "factors": {
+    "value": 0.73,
+    "quality": 0.45,
+    "momentum": 1.45,
+    "low_vol": 0.87
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 13,
+   "symbol": "OPRT",
+   "name": "Oportun Financial Corporation - common stock",
+   "sector": "Financials",
+   "close": 10.8,
+   "mcap": "$497.7M",
+   "composite": 0.87,
+   "factors": {
+    "value": 0.54,
+    "quality": 0.37,
+    "momentum": 2.69,
+    "low_vol": -1.24
+   },
+   "reasons": [
+    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 14,
+   "symbol": "CART",
+   "name": "Maplebear Inc. - Common Stock",
+   "sector": "Industrials",
+   "close": 56.36,
+   "mcap": "$13.3B",
+   "composite": 0.85,
+   "factors": {
+    "value": 0.31,
+    "quality": 1.22,
+    "momentum": 1.22,
+    "low_vol": 0.31
+   },
+   "reasons": [
+    "trades steadily (low volatility)",
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 15,
+   "symbol": "EG",
+   "name": "Everest Group, Ltd. Common Stock",
+   "sector": "Financials",
+   "close": 402.44,
+   "mcap": "$14.9B",
+   "composite": 0.85,
+   "factors": {
+    "value": 1.06,
+    "quality": 0.83,
+    "momentum": 0.6,
+    "low_vol": 1.02
+   },
+   "reasons": [
+    "generates a lot of free cash for its price",
+    "in a strong 12-month uptrend",
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 16,
+   "symbol": "APA",
+   "name": "APA Corporation - Common Stock",
+   "sector": "Energy",
+   "close": 43.58,
+   "mcap": "$14.6B",
+   "composite": 0.85,
+   "factors": {
+    "value": 0.73,
+    "quality": 0.61,
+    "momentum": 1.61,
+    "low_vol": -0.03
+   },
+   "reasons": [
+    "strong return on assets",
+    "trades steadily (low volatility)",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 17,
+   "symbol": "KELYA",
+   "name": "Kelly Services, Inc. - Class A Common Stock",
+   "sector": "Industrials",
+   "close": 12.22,
+   "mcap": "$428.9M",
+   "composite": 0.84,
+   "factors": {
+    "value": 1.55,
+    "quality": 0.21,
+    "momentum": 1.1,
+    "low_vol": 0.38
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "strong return on assets",
+    "conservatively financed (low debt)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 18,
+   "symbol": "PGNY",
+   "name": "Progyny, Inc. - Common Stock",
+   "sector": "Healthcare",
+   "close": 36.97,
+   "mcap": "$2.7B",
+   "composite": 0.83,
+   "factors": {
+    "value": 0.92,
+    "quality": 0.86,
+    "momentum": 0.84,
+    "low_vol": 0.59
+   },
+   "reasons": [],
+   "flags": []
+  },
+  {
+   "rank": 19,
+   "symbol": "RPRX",
+   "name": "Royalty Pharma plc - Class A Ordinary Shares",
+   "sector": "Healthcare",
+   "close": 70.54,
+   "mcap": "$30.3B",
+   "composite": 0.82,
+   "factors": {
+    "value": 0.87,
+    "quality": 0.08,
+    "momentum": 0.69,
+    "low_vol": 2.46
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "strong return on assets"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 20,
+   "symbol": "PBI",
+   "name": "Pitney Bowes Inc. Common Stock",
+   "sector": "Technology",
+   "close": 14.91,
+   "mcap": "$2.0B",
+   "composite": 0.82,
+   "factors": {
+    "value": 1.79,
+    "quality": -0.22,
+    "momentum": 0.58,
+    "low_vol": 1.75
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 21,
+   "symbol": "TREX",
+   "name": "Trex Company, Inc. Common Stock",
+   "sector": "Materials",
+   "close": 51.45,
+   "mcap": "$5.1B",
+   "composite": 0.82,
+   "factors": {
+    "value": 0.13,
+    "quality": 0.7,
+    "momentum": 1.58,
+    "low_vol": 0.65
+   },
+   "reasons": [
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 22,
+   "symbol": "RNG",
+   "name": "RingCentral, Inc. Class A Common Stock",
+   "sector": "Technology",
+   "close": 71.57,
+   "mcap": "$6.4B",
+   "composite": 0.82,
+   "factors": {
+    "value": 1.2,
+    "quality": 0.11,
+    "momentum": 1.71,
+    "low_vol": -0.19
+   },
+   "reasons": [],
+   "flags": [
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 23,
+   "symbol": "HAE",
+   "name": "Haemonetics Corporation Common Stock",
+   "sector": "Healthcare",
+   "close": 124.96,
+   "mcap": "$5.7B",
+   "composite": 0.8,
+   "factors": {
+    "value": 0.47,
+    "quality": 0.5,
+    "momentum": 1.29,
+    "low_vol": 0.99
+   },
+   "reasons": [
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 24,
+   "symbol": "VNCE",
+   "name": "Vince Holding Corp. - Common Stock",
+   "sector": "Consumer Discretionary",
+   "close": 8.25,
+   "mcap": "$106.8M",
+   "composite": 0.79,
+   "factors": {
+    "value": 0.64,
+    "quality": 0.4,
+    "momentum": 2.75,
+    "low_vol": -2.09
+   },
+   "reasons": [
+    "trades steadily (low volatility)",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 25,
+   "symbol": "SENEA",
+   "name": "Seneca Foods Corp. - Class A Common Stock",
+   "sector": "Consumer Staples",
+   "close": 34.91,
+   "mcap": "$241.3M",
+   "composite": 0.79,
+   "factors": {
+    "value": 1.65,
+    "quality": 0.66,
+    "momentum": 0.83,
+    "low_vol": -0.47
+   },
+   "reasons": [
+    "in a strong 12-month uptrend",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 26,
+   "symbol": "MIDD",
+   "name": "The Middleby Corporation - Common Stock",
+   "sector": "Industrials",
+   "close": 126.16,
+   "mcap": "$5.5B",
+   "composite": 0.79,
+   "factors": {
+    "value": 0.44,
+    "quality": 1.18,
+    "momentum": 0.58,
+    "low_vol": 0.99
+   },
+   "reasons": [
+    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)",
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 27,
+   "symbol": "DRH",
+   "name": "Diamondrock Hospitality Company - Common Stock",
+   "sector": "Real Estate",
+   "close": 14.78,
+   "mcap": "$3.0B",
+   "composite": 0.78,
+   "factors": {
+    "value": 0.15,
+    "quality": 0.37,
+    "momentum": 1.97,
+    "low_vol": 0.29
+   },
+   "reasons": [
+    "highly profitable on its assets",
+    "strong return on assets",
+    "in a strong 12-month uptrend",
+    "buying back its own shares"
+   ],
+   "flags": [
+    "earnings not backed by cash flow"
+   ]
+  },
+  {
+   "rank": 28,
+   "symbol": "TRV",
+   "name": "The Travelers Companies, Inc. Common Stock",
+   "sector": "Financials",
+   "close": 390.8,
+   "mcap": "$80.1B",
+   "composite": 0.78,
+   "factors": {
+    "value": 0.4,
+    "quality": 0.5,
+    "momentum": 1.15,
+    "low_vol": 1.21
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "earnings backed by real cash flow",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 29,
+   "symbol": "DXC",
+   "name": "DXC Technology Company Common Stock ",
+   "sector": "Technology",
+   "close": 14.69,
+   "mcap": "$2.3B",
+   "composite": 0.77,
+   "factors": {
+    "value": 1.67,
+    "quality": 0.4,
+    "momentum": 0.68,
+    "low_vol": 0.19
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 30,
+   "symbol": "CROX",
+   "name": "Crocs, Inc. - Common Stock",
+   "sector": "Industrials",
+   "close": 153.67,
+   "mcap": "$7.0B",
+   "composite": 0.77,
+   "factors": {
+    "value": 0.77,
+    "quality": 0.33,
+    "momentum": 1.63,
+    "low_vol": -0.09
+   },
+   "reasons": [
+    "highly profitable on its assets",
+    "strong return on assets",
+    "conservatively financed (low debt)",
+    "earnings backed by real cash flow"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 31,
+   "symbol": "TIPT",
+   "name": "Tiptree Inc. - Common Stock",
+   "sector": "Financials",
+   "close": 16.76,
+   "mcap": "$610.5M",
+   "composite": 0.76,
+   "factors": {
+    "value": 1.66,
+    "quality": 1.26,
+    "momentum": -0.6,
+    "low_vol": 0.99
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 32,
+   "symbol": "DJCO",
+   "name": "Daily Journal Corp. (S.C.) - Common Stock",
+   "sector": "Materials",
+   "close": 497.45,
+   "mcap": "$685.5M",
+   "composite": 0.76,
+   "factors": {
+    "value": 0.38,
+    "quality": 0.36,
+    "momentum": 1.56,
+    "low_vol": 0.6
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "strong return on assets",
+    "earnings backed by real cash flow"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 33,
+   "symbol": "CERT",
+   "name": "Certara, Inc. - Common Stock",
+   "sector": "Technology",
+   "close": 10.27,
+   "mcap": "$1.6B",
+   "composite": 0.75,
+   "factors": {
+    "value": 0.45,
+    "quality": 0.6,
+    "momentum": 1.38,
+    "low_vol": 0.32
+   },
+   "reasons": [
+    "priced low versus its book value",
+    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 34,
+   "symbol": "UTMD",
+   "name": "Utah Medical Products, Inc. - Common Stock",
+   "sector": "Healthcare",
+   "close": 69.57,
+   "mcap": "$198.2M",
+   "composite": 0.75,
+   "factors": {
+    "value": 1.45,
+    "quality": 0.31,
+    "momentum": 0.15,
+    "low_vol": 1.66
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 35,
+   "symbol": "INFU",
+   "name": "InfuSystems Holdings, Inc. Common Stock",
+   "sector": "Healthcare",
+   "close": 14.13,
+   "mcap": "$283.1M",
+   "composite": 0.75,
+   "factors": {
+    "value": 0.72,
+    "quality": 0.71,
+    "momentum": 0.97,
+    "low_vol": 0.45
+   },
+   "reasons": [
+    "trades steadily (low volatility)",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 36,
+   "symbol": "TK",
+   "name": "Teekay Corporation Ltd. Common Stock",
+   "sector": "Industrials",
+   "close": 13.99,
+   "mcap": "$1.2B",
+   "composite": 0.75,
+   "factors": {
+    "value": 1.16,
+    "quality": 0.82,
+    "momentum": 0.46,
+    "low_vol": 0.51
+   },
+   "reasons": [
+    "highly profitable on its assets",
+    "strong return on assets",
+    "earnings backed by real cash flow",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 37,
+   "symbol": "ZIM",
+   "name": "ZIM Integrated Shipping Services Ltd. Ordinary Shares",
+   "sector": "Industrials",
+   "close": 32.57,
+   "mcap": "$3.9B",
+   "composite": 0.75,
+   "factors": {
+    "value": 1.67,
+    "quality": 0.14,
+    "momentum": 0.92,
+    "low_vol": 0.07
+   },
+   "reasons": [],
+   "flags": []
+  },
+  {
+   "rank": 38,
+   "symbol": "PRSU",
+   "name": "Pursuit Attractions and Hospitality, Inc. Common Stock",
+   "sector": "Consumer Discretionary",
+   "close": 52.36,
+   "mcap": "$1.4B",
+   "composite": 0.74,
+   "factors": {
+    "value": 0.16,
+    "quality": 0.87,
+    "momentum": 1.0,
+    "low_vol": 0.93
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 39,
+   "symbol": "ABBV",
+   "name": "AbbVie Inc. Common Stock",
+   "sector": "Healthcare",
+   "close": 293.04,
+   "mcap": "$518.0B",
+   "composite": 0.74,
+   "factors": {
+    "value": 0.68,
+    "quality": 0.26,
+    "momentum": 0.52,
+    "low_vol": 2.23
+   },
+   "reasons": [
+    "earnings backed by real cash flow",
+    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 40,
+   "symbol": "HST",
+   "name": "Host Hotels & Resorts, Inc. - Common Stock",
+   "sector": "Real Estate",
+   "close": 25.28,
+   "mcap": "$17.3B",
+   "composite": 0.73,
+   "factors": {
+    "value": 0.09,
+    "quality": 0.56,
+    "momentum": 1.65,
+    "low_vol": 0.3
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 41,
+   "symbol": "MANH",
+   "name": "Manhattan Associates, Inc. - Common Stock",
+   "sector": "Technology",
+   "close": 248.5,
+   "mcap": "$14.4B",
+   "composite": 0.73,
+   "factors": {
+    "value": -0.39,
+    "quality": 1.22,
+    "momentum": 1.15,
+    "low_vol": 0.79
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "in a strong 12-month uptrend",
+    "buying back its own shares"
+   ],
+   "flags": [
+    "heavily indebted"
+   ]
+  },
+  {
+   "rank": 42,
+   "symbol": "ANDG",
+   "name": "Andersen Group Inc. Class A Common Stock",
+   "sector": "Industrials",
+   "close": 50.09,
+   "mcap": "$812.2M",
+   "composite": 0.73,
+   "factors": {
+    "value": 0.28,
+    "quality": 0.56,
+    "momentum": 1.91,
+    "low_vol": -0.52
+   },
+   "reasons": [
+    "strong return on assets",
+    "earnings backed by real cash flow",
+    "in a strong 12-month uptrend",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 43,
+   "symbol": "KINS",
+   "name": "Kingstone Companies, Inc - Common Stock",
+   "sector": "Financials",
+   "close": 20.7,
+   "mcap": "$299.8M",
+   "composite": 0.73,
+   "factors": {
+    "value": 0.39,
+    "quality": 0.63,
+    "momentum": 1.79,
+    "low_vol": -0.62
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "highly profitable on its assets",
+    "strong return on assets",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 44,
+   "symbol": "RNR",
+   "name": "RenaissanceRe Holdings Ltd. Common Stock",
+   "sector": "Financials",
+   "close": 323.63,
+   "mcap": "$13.1B",
+   "composite": 0.72,
+   "factors": {
+    "value": 1.2,
+    "quality": 0.54,
+    "momentum": 0.58,
+    "low_vol": 0.59
+   },
+   "reasons": [
+    "in a strong 12-month uptrend"
+   ],
+   "flags": [
+    "very volatile"
+   ]
+  },
+  {
+   "rank": 45,
+   "symbol": "BOX",
+   "name": "Box, Inc. Class A Common Stock",
+   "sector": "Technology",
+   "close": 46.97,
+   "mcap": "$6.5B",
+   "composite": 0.72,
+   "factors": {
+    "value": 0.56,
+    "quality": 0.33,
+    "momentum": 0.96,
+    "low_vol": 1.28
+   },
+   "reasons": [
+    "earnings backed by real cash flow",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 46,
+   "symbol": "CRCT",
+   "name": "Cricut, Inc. - Class A common stock",
+   "sector": "Industrials",
+   "close": 9.66,
+   "mcap": "$2.0B",
+   "composite": 0.72,
+   "factors": {
+    "value": 0.18,
+    "quality": 0.59,
+    "momentum": 1.91,
+    "low_vol": -0.51
+   },
+   "reasons": [
+    "priced low versus its book value",
+    "trades steadily (low volatility)"
+   ],
+   "flags": [
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 47,
+   "symbol": "AER",
+   "name": "AerCap Holdings N.V. Ordinary Shares",
+   "sector": "Industrials",
+   "close": 169.54,
+   "mcap": "$28.3B",
+   "composite": 0.72,
+   "factors": {
+    "value": 1.18,
+    "quality": -0.12,
+    "momentum": 0.66,
+    "low_vol": 1.72
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "highly profitable on its assets",
+    "strong return on assets",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": [
+    "very volatile",
+    "earnings not backed by cash flow"
+   ]
+  },
+  {
+   "rank": 48,
+   "symbol": "BWLP",
+   "name": "BW LPG Limited Common Shares",
+   "sector": "Industrials",
+   "close": 23.87,
+   "mcap": "$3.6B",
+   "composite": 0.71,
+   "factors": {
+    "value": 0.68,
+    "quality": 0.71,
+    "momentum": 0.88,
+    "low_vol": 0.45
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "strong return on assets"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 49,
+   "symbol": "EPD",
+   "name": "Enterprise Products Partners L.P. Common Stock",
+   "sector": "Utilities",
+   "close": 36.93,
+   "mcap": "$79.6B",
+   "composite": 0.71,
+   "factors": {
+    "value": 0.94,
+    "quality": 0.73,
+    "momentum": 0.54,
+    "low_vol": 0.65
+   },
+   "reasons": [
+    "earnings backed by real cash flow",
+    "buying back its own shares",
+    "growing with discipline, not empire-building",
+    "insiders are buying with their own money"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 50,
+   "symbol": "PFE",
+   "name": "Pfizer, Inc. Common Stock",
+   "sector": "Healthcare",
+   "close": 28.05,
+   "mcap": "$159.9B",
+   "composite": 0.71,
+   "factors": {
+    "value": 0.82,
+    "quality": 0.15,
+    "momentum": 0.17,
+    "low_vol": 2.75
+   },
+   "reasons": [
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 51,
+   "symbol": "DCTH",
+   "name": "Delcath Systems, Inc. - Common Stock",
+   "sector": "Healthcare",
+   "close": 19.54,
+   "mcap": "$679.8M",
+   "composite": 0.71,
+   "factors": {
+    "value": 0.44,
+    "quality": 0.63,
+    "momentum": 1.24,
+    "low_vol": 0.28
+   },
+   "reasons": [
+    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 52,
+   "symbol": "HOG",
+   "name": "Harley-Davidson, Inc. Common Stock",
+   "sector": "Industrials",
+   "close": 30.88,
+   "mcap": "$3.1B",
+   "composite": 0.71,
+   "factors": {
+    "value": 0.86,
+    "quality": 0.53,
+    "momentum": 0.87,
+    "low_vol": 0.5
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "trades steadily (low volatility)",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 53,
+   "symbol": "GIC",
+   "name": "Global Industrial Company Common Stock",
+   "sector": "Consumer Discretionary",
+   "close": 45.11,
+   "mcap": "$1.7B",
+   "composite": 0.71,
+   "factors": {
+    "value": -0.08,
+    "quality": 0.44,
+    "momentum": 1.31,
+    "low_vol": 1.37
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 54,
+   "symbol": "VISN",
+   "name": "Vistance Networks, Inc.  - Common Stock",
+   "sector": "Industrials",
+   "close": 3.98,
+   "mcap": "$810.3M",
+   "composite": 0.71,
+   "factors": {
+    "value": 2.09,
+    "quality": 0.85,
+    "momentum": -0.12,
+    "low_vol": -0.24
+   },
+   "reasons": [
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 55,
+   "symbol": "ACU",
+   "name": "Acme United Corporation. Common Stock",
+   "sector": "Industrials",
+   "close": 65.53,
+   "mcap": "$260.0M",
+   "composite": 0.7,
+   "factors": {
+    "value": -0.27,
+    "quality": 0.26,
+    "momentum": 1.68,
+    "low_vol": 1.28
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "highly profitable on its assets",
+    "strong return on assets",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 56,
+   "symbol": "EXEL",
+   "name": "Exelixis, Inc. - Common Stock",
+   "sector": "Healthcare",
+   "close": 68.49,
+   "mcap": "$16.7B",
+   "composite": 0.7,
+   "factors": {
+    "value": 0.74,
+    "quality": 0.36,
+    "momentum": 0.74,
+    "low_vol": 1.27
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "strong return on assets"
+   ],
+   "flags": [
+    "earnings not backed by cash flow"
+   ]
+  },
+  {
+   "rank": 57,
+   "symbol": "BFH",
+   "name": "Bread Financial Holdings, Inc. Common Stock",
+   "sector": "Financials",
+   "close": 83.88,
+   "mcap": "$3.2B",
+   "composite": 0.7,
+   "factors": {
+    "value": 1.73,
+    "quality": 0.45,
+    "momentum": 0.79,
+    "low_vol": -0.66
+   },
+   "reasons": [
+    "priced low versus its book value",
+    "conservatively financed (low debt)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 58,
+   "symbol": "KRG",
+   "name": "Kite Realty Group Trust Common Stock",
+   "sector": "Real Estate",
+   "close": 24.57,
+   "mcap": "$4.9B",
+   "composite": 0.7,
+   "factors": {
+    "value": 0.76,
+    "quality": 0.41,
+    "momentum": 0.45,
+    "low_vol": 1.69
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "strong return on assets",
+    "conservatively financed (low debt)",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": [
+    "earnings not backed by cash flow"
+   ]
+  },
+  {
+   "rank": 59,
+   "symbol": "NEXN",
+   "name": "Nexxen International Ltd. - Ordinary Shares",
+   "sector": "Technology",
+   "close": 9.7,
+   "mcap": "$546.0M",
+   "composite": 0.7,
+   "factors": {
+    "value": 1.29,
+    "quality": 0.49,
+    "momentum": 0.22,
+    "low_vol": 1.09
+   },
+   "reasons": [
+    "earnings backed by real cash flow",
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 60,
+   "symbol": "NRP",
+   "name": "Natural Resource Partners LP Limited Partnership",
+   "sector": "Materials",
+   "close": 117.47,
+   "mcap": "$1.6B",
+   "composite": 0.7,
+   "factors": {
+    "value": 0.22,
+    "quality": 0.44,
+    "momentum": 0.62,
+    "low_vol": 2.15
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": [
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 61,
+   "symbol": "OGE",
+   "name": "OGE Energy Corp Common Stock",
+   "sector": "Utilities",
+   "close": 50.98,
+   "mcap": "$10.5B",
+   "composite": 0.7,
+   "factors": {
+    "value": 0.23,
+    "quality": 0.76,
+    "momentum": 0.65,
+    "low_vol": 1.47
+   },
+   "reasons": [
+    "conservatively financed (low debt)",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 62,
+   "symbol": "DGX",
+   "name": "Quest Diagnostics Incorporated Common Stock",
+   "sector": "Healthcare",
+   "close": 265.94,
+   "mcap": "$29.3B",
+   "composite": 0.7,
+   "factors": {
+    "value": 0.66,
+    "quality": 0.09,
+    "momentum": 0.5,
+    "low_vol": 2.37
+   },
+   "reasons": [
+    "highly profitable on its assets",
+    "earnings backed by real cash flow",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": [
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 63,
+   "symbol": "ACCO",
+   "name": "Acco Brands Corporation Common Stock",
+   "sector": "Materials",
+   "close": 5.15,
+   "mcap": "$475.6M",
+   "composite": 0.7,
+   "factors": {
+    "value": 0.69,
+    "quality": -0.15,
+    "momentum": 1.68,
+    "low_vol": 0.44
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "priced low versus its book value",
+    "conservatively financed (low debt)",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 64,
+   "symbol": "FTDR",
+   "name": "Frontdoor, Inc. - Common Stock",
+   "sector": "Industrials",
+   "close": 92.85,
+   "mcap": "$6.3B",
+   "composite": 0.7,
+   "factors": {
+    "value": -0.04,
+    "quality": 0.68,
+    "momentum": 1.53,
+    "low_vol": 0.3
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "earnings backed by real cash flow"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 65,
+   "symbol": "CON",
+   "name": "Concentra Group Holdings Parent, Inc. Common Stock",
+   "sector": "Healthcare",
+   "close": 43.89,
+   "mcap": "$5.6B",
+   "composite": 0.7,
+   "factors": {
+    "value": 0.36,
+    "quality": -0.02,
+    "momentum": 1.18,
+    "low_vol": 1.72
+   },
+   "reasons": [
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 66,
+   "symbol": "KROS",
+   "name": "Keros Therapeutics, Inc. - common stock",
+   "sector": "Healthcare",
+   "close": 12.22,
+   "mcap": "$239.8M",
+   "composite": 0.7,
+   "factors": {
+    "value": 2.29,
+    "quality": 1.17,
+    "momentum": -0.97,
+    "low_vol": 0.4
+   },
+   "reasons": [
+    "conservatively financed (low debt)",
+    "in a strong 12-month uptrend",
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 67,
+   "symbol": "VNT",
+   "name": "Vontier Corporation Common Stock ",
+   "sector": "Technology",
+   "close": 43.02,
+   "mcap": "$5.7B",
+   "composite": 0.69,
+   "factors": {
+    "value": 0.92,
+    "quality": 0.14,
+    "momentum": 0.46,
+    "low_vol": 1.89
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 68,
+   "symbol": "THG",
+   "name": "Hanover Insurance Group Inc",
+   "sector": "Financials",
+   "close": 235.61,
+   "mcap": "$8.1B",
+   "composite": 0.69,
+   "factors": {
+    "value": 0.25,
+    "quality": 0.42,
+    "momentum": 1.05,
+    "low_vol": 1.28
+   },
+   "reasons": [
+    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 69,
+   "symbol": "RCEL",
+   "name": "Avita Medical, Inc. - Common Stock",
+   "sector": "Healthcare",
+   "close": 17.15,
+   "mcap": "$538.9M",
+   "composite": 0.69,
+   "factors": {
+    "value": -0.16,
+    "quality": 0.48,
+    "momentum": 2.34,
+    "low_vol": -0.74
+   },
+   "reasons": [
+    "strong return on assets",
+    "earnings backed by real cash flow",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 70,
+   "symbol": "CXW",
+   "name": "CoreCivic, Inc. Common Stock",
+   "sector": "Real Estate",
+   "close": 31.96,
+   "mcap": "$2.8B",
+   "composite": 0.69,
+   "factors": {
+    "value": 0.96,
+    "quality": -0.18,
+    "momentum": 2.36,
+    "low_vol": -1.35
+   },
+   "reasons": [
+    "generates a lot of free cash for its price",
+    "earnings backed by real cash flow",
+    "insiders are buying with their own money"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 71,
+   "symbol": "EDRY",
+   "name": "EuroDry Ltd. - Common Shares",
+   "sector": "Industrials",
+   "close": 42.31,
+   "mcap": "$121.3M",
+   "composite": 0.69,
+   "factors": {
+    "value": 0.27,
+    "quality": 0.35,
+    "momentum": 2.26,
+    "low_vol": -1.08
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "strong return on assets",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": [
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 72,
+   "symbol": "CTVA",
+   "name": "Corteva, Inc. Common Stock ",
+   "sector": "Materials",
+   "close": 7.81,
+   "mcap": "$5.2B",
+   "composite": 0.69,
+   "factors": {
+    "value": 1.99,
+    "quality": -0.08,
+    "momentum": 0.44,
+    "low_vol": 0.56
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 73,
+   "symbol": "CRL",
+   "name": "Charles River Laboratories International, Inc. Common Stock",
+   "sector": "Healthcare",
+   "close": 327.65,
+   "mcap": "$15.7B",
+   "composite": 0.69,
+   "factors": {
+    "value": 0.55,
+    "quality": 0.2,
+    "momentum": 1.32,
+    "low_vol": 0.63
+   },
+   "reasons": [
+    "conservatively financed (low debt)",
+    "trades steadily (low volatility)"
+   ],
+   "flags": [
+    "thinly traded"
+   ]
+  },
+  {
+   "rank": 74,
+   "symbol": "SLDE",
+   "name": "Slide Insurance Holdings, Inc. - Common Stock",
+   "sector": "Financials",
+   "close": 24.45,
+   "mcap": "$2.9B",
+   "composite": 0.69,
+   "factors": {
+    "value": 0.91,
+    "quality": 0.24,
+    "momentum": 1.59,
+    "low_vol": -0.59
+   },
+   "reasons": [
+    "priced low versus its book value",
+    "conservatively financed (low debt)"
+   ],
+   "flags": [
+    "very volatile"
+   ]
+  },
+  {
+   "rank": 75,
+   "symbol": "SPB",
+   "name": "Spectrum Brands Holdings, Inc. Common Stock",
+   "sector": "Technology",
+   "close": 73.35,
+   "mcap": "$1.7B",
+   "composite": 0.68,
+   "factors": {
+    "value": 0.91,
+    "quality": 0.13,
+    "momentum": 0.63,
+    "low_vol": 1.54
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "trades steadily (low volatility)",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 76,
+   "symbol": "ALRM",
+   "name": "Alarm.com Holdings, Inc. - Common Stock",
+   "sector": "Technology",
+   "close": 67.03,
+   "mcap": "$3.3B",
+   "composite": 0.68,
+   "factors": {
+    "value": 0.41,
+    "quality": 0.21,
+    "momentum": 0.73,
+    "low_vol": 2.0
+   },
+   "reasons": [
+    "highly profitable on its assets",
+    "strong return on assets",
+    "earnings backed by real cash flow",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 77,
+   "symbol": "DD",
+   "name": "DuPont de Nemours, Inc. Common Stock",
+   "sector": "Materials",
+   "close": 152.06,
+   "mcap": "$20.2B",
+   "composite": 0.68,
+   "factors": {
+    "value": 0.48,
+    "quality": 0.47,
+    "momentum": 0.66,
+    "low_vol": 1.48
+   },
+   "reasons": [
+    "highly profitable on its assets",
+    "strong return on assets",
+    "earnings backed by real cash flow",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 78,
+   "symbol": "MLKN",
+   "name": "MillerKnoll, Inc. - Common Stock",
+   "sector": "Materials",
+   "close": 18.13,
+   "mcap": "$1.2B",
+   "composite": 0.68,
+   "factors": {
+    "value": 0.5,
+    "quality": 0.04,
+    "momentum": 1.68,
+    "low_vol": 0.26
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "trades steadily (low volatility)",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 79,
+   "symbol": "HBB",
+   "name": "Hamilton Beach Brands Holding Company Class A Common Stock ",
+   "sector": "Industrials",
+   "close": 28.85,
+   "mcap": "$391.0M",
+   "composite": 0.68,
+   "factors": {
+    "value": 0.53,
+    "quality": 0.2,
+    "momentum": 1.77,
+    "low_vol": -0.28
+   },
+   "reasons": [
+    "strong return on assets",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 80,
+   "symbol": "IFF",
+   "name": "International Flavors & Fragrances, Inc. Common Stock",
+   "sector": "Materials",
+   "close": 81.13,
+   "mcap": "$20.3B",
+   "composite": 0.68,
+   "factors": {
+    "value": 0.19,
+    "quality": 0.87,
+    "momentum": 0.8,
+    "low_vol": 0.88
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 81,
+   "symbol": "WEYS",
+   "name": "Weyco Group, Inc. - Common Stock",
+   "sector": "Consumer Discretionary",
+   "close": 45.53,
+   "mcap": "$439.9M",
+   "composite": 0.68,
+   "factors": {
+    "value": 0.27,
+    "quality": 0.4,
+    "momentum": 1.55,
+    "low_vol": 0.15
+   },
+   "reasons": [
+    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 82,
+   "symbol": "HCA",
+   "name": "HCA Healthcare, Inc. Common Stock",
+   "sector": "Healthcare",
+   "close": 477.13,
+   "mcap": "$99.7B",
+   "composite": 0.67,
+   "factors": {
+    "value": 1.5,
+    "quality": 0.39,
+    "momentum": -0.03,
+    "low_vol": 1.28
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 83,
+   "symbol": "VRSN",
+   "name": "VeriSign, Inc. - Common Stock",
+   "sector": "Technology",
+   "close": 321.97,
+   "mcap": "$28.9B",
+   "composite": 0.67,
+   "factors": {
+    "value": 0.44,
+    "quality": 0.52,
+    "momentum": 0.29,
+    "low_vol": 2.14
+   },
+   "reasons": [
+    "highly profitable on its assets",
+    "conservatively financed (low debt)",
+    "in a strong 12-month uptrend",
+    "growing revenue quickly"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 84,
+   "symbol": "MD",
+   "name": "Pediatrix Medical Group, Inc. Common Stock",
+   "sector": "Healthcare",
+   "close": 29.45,
+   "mcap": "$2.3B",
+   "composite": 0.67,
+   "factors": {
+    "value": 1.25,
+    "quality": 0.16,
+    "momentum": 0.45,
+    "low_vol": 1.19
+   },
+   "reasons": [
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 85,
+   "symbol": "HON",
+   "name": "Honeywell International Inc. - Common Stock",
+   "sector": "Industrials",
+   "close": 227.16,
+   "mcap": "$72.1B",
+   "composite": 0.67,
+   "factors": {
+    "value": 1.02,
+    "quality": 0.6,
+    "momentum": 0.01,
+    "low_vol": 1.55
+   },
+   "reasons": [
+    "highly profitable on its assets",
+    "strong return on assets",
+    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 86,
+   "symbol": "TXG",
+   "name": "10x Genomics, Inc. - Common Stock",
+   "sector": "Technology",
+   "close": 58.49,
+   "mcap": "$7.5B",
+   "composite": 0.67,
+   "factors": {
+    "value": -0.68,
+    "quality": 0.4,
+    "momentum": 2.62,
+    "low_vol": -0.47
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "strong return on assets"
+   ],
+   "flags": [
+    "earnings not backed by cash flow"
+   ]
+  },
+  {
+   "rank": 87,
+   "symbol": "DINO",
+   "name": "HF Sinclair Corporation Common Stock",
+   "sector": "Industrials",
+   "close": 86.16,
+   "mcap": "$14.8B",
+   "composite": 0.67,
+   "factors": {
+    "value": 1.04,
+    "quality": -0.07,
+    "momentum": 1.29,
+    "low_vol": 0.28
+   },
+   "reasons": [
+    "conservatively financed (low debt)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 88,
+   "symbol": "RSG",
+   "name": "Republic Services, Inc. Common Stock",
+   "sector": "Utilities",
+   "close": 246.58,
+   "mcap": "$75.1B",
+   "composite": 0.67,
+   "factors": {
+    "value": -0.09,
+    "quality": 0.92,
+    "momentum": 1.18,
+    "low_vol": 0.38
+   },
+   "reasons": [
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 89,
+   "symbol": "CARG",
+   "name": "CarGurus, Inc. - Class A Common Stock",
+   "sector": "Technology",
+   "close": 32.26,
+   "mcap": "$3.2B",
+   "composite": 0.67,
+   "factors": {
+    "value": 0.59,
+    "quality": 1.13,
+    "momentum": 0.02,
+    "low_vol": 1.15
+   },
+   "reasons": [
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 90,
+   "symbol": "VSH",
+   "name": "Vishay Intertechnology, Inc. Common Stock",
+   "sector": "Technology",
+   "close": 23.17,
+   "mcap": "$399.7M",
+   "composite": 0.66,
+   "factors": {
+    "value": 2.56,
+    "quality": -0.19,
+    "momentum": 0.51,
+    "low_vol": -0.49
+   },
+   "reasons": [
+    "strong return on assets",
+    "conservatively financed (low debt)",
+    "in a strong 12-month uptrend",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 91,
+   "symbol": "TFX",
+   "name": "Teleflex Incorporated Common Stock",
+   "sector": "Healthcare",
+   "close": 163.51,
+   "mcap": "$6.5B",
+   "composite": 0.66,
+   "factors": {
+    "value": 1.26,
+    "quality": 0.29,
+    "momentum": 0.33,
+    "low_vol": 1.1
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 92,
+   "symbol": "DFIN",
+   "name": "Donnelley Financial Solutions, Inc. Common Stock ",
+   "sector": "Industrials",
+   "close": 61.45,
+   "mcap": "$1.5B",
+   "composite": 0.66,
+   "factors": {
+    "value": 0.56,
+    "quality": 0.47,
+    "momentum": 1.3,
+    "low_vol": -0.06
+   },
+   "reasons": [
+    "trades steadily (low volatility)",
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 93,
+   "symbol": "ATLO",
+   "name": "Ames National Corporation - Common Stock",
+   "sector": "Financials",
+   "close": 29.85,
+   "mcap": "$264.4M",
+   "composite": 0.66,
+   "factors": {
+    "value": 0.03,
+    "quality": 0.17,
+    "momentum": 1.31,
+    "low_vol": 1.39
+   },
+   "reasons": [
+    "generates a lot of free cash for its price",
+    "earnings backed by real cash flow"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 94,
+   "symbol": "LH",
+   "name": "Labcorp Holdings Inc. Common Stock",
+   "sector": "Healthcare",
+   "close": 378.08,
+   "mcap": "$30.7B",
+   "composite": 0.66,
+   "factors": {
+    "value": 0.65,
+    "quality": -0.12,
+    "momentum": 0.63,
+    "low_vol": 2.29
+   },
+   "reasons": [
+    "conservatively financed (low debt)",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 95,
+   "symbol": "NECB",
+   "name": "NorthEast Community Bancorp, Inc. - Common Stock",
+   "sector": "Financials",
+   "close": 27.1,
+   "mcap": "$373.2M",
+   "composite": 0.66,
+   "factors": {
+    "value": 0.74,
+    "quality": -0.01,
+    "momentum": 1.06,
+    "low_vol": 1.03
+   },
+   "reasons": [
+    "generates a lot of free cash for its price",
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 96,
+   "symbol": "AVTR",
+   "name": "Avantor, Inc. Common Stock",
+   "sector": "Technology",
+   "close": 13.53,
+   "mcap": "$9.2B",
+   "composite": 0.66,
+   "factors": {
+    "value": 0.64,
+    "quality": 0.14,
+    "momentum": 1.04,
+    "low_vol": 0.96
+   },
+   "reasons": [
+    "trades steadily (low volatility)"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 97,
+   "symbol": "CDNA",
+   "name": "CareDx, Inc. - Common Stock",
+   "sector": "Healthcare",
+   "close": 78.93,
+   "mcap": "$4.1B",
+   "composite": 0.66,
+   "factors": {
+    "value": 0.08,
+    "quality": -0.09,
+    "momentum": 2.33,
+    "low_vol": -0.25
+   },
+   "reasons": [
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 98,
+   "symbol": "BIO",
+   "name": "Bio-Rad Laboratories, Inc. Class A Common Stock",
+   "sector": "Technology",
+   "close": 351.0,
+   "mcap": "$9.6B",
+   "composite": 0.65,
+   "factors": {
+    "value": 1.14,
+    "quality": -0.19,
+    "momentum": 0.69,
+    "low_vol": 1.46
+   },
+   "reasons": [
+    "highly profitable on its assets",
+    "strong return on assets",
+    "in a strong 12-month uptrend",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 99,
+   "symbol": "DBX",
+   "name": "Dropbox, Inc. - Class A Common Stock",
+   "sector": "Technology",
+   "close": 37.05,
+   "mcap": "$9.9B",
+   "composite": 0.65,
+   "factors": {
+    "value": 1.38,
+    "quality": 0.2,
+    "momentum": 0.16,
+    "low_vol": 1.31
+   },
+   "reasons": [
+    "in a strong 12-month uptrend"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 100,
+   "symbol": "FTV",
+   "name": "Fortive Corporation Common Stock ",
+   "sector": "Technology",
+   "close": 63.95,
+   "mcap": "$19.0B",
+   "composite": 0.65,
+   "factors": {
+    "value": 0.62,
+    "quality": 0.12,
+    "momentum": 0.36,
+    "low_vol": 2.33
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "priced low versus its book value",
+    "strong return on assets"
+   ],
+   "flags": [
+    "in a long downtrend"
+   ]
+  }
+ ],
+ "overall_commentary": "Scan of 2026-12-10: 3,313 stocks scored, 2,918 with complete data on all four factors. Leadership is broad \u2014 the top 30 spans 10 sectors, led by Industrials and Technology. Today's leaders score strongest on momentum (12-month price trend) and value (cheapness vs fundamentals). The single highest composite belongs to BSET (Materials), scoring +1.03. New to the top 25 since the previous scan: VNCE.",
+ "sectors": {
+  "Industrials": {
+   "commentary": "Industrials: 600 stocks with complete factor data. Sector leaders: DAC (#2 overall), PAGP (#3 overall) and GSL (#8 overall). The sector's strongest names lean on value and momentum. Its leaders are in strong uptrends (median 12-month return +56%). New in the sector's top ten: TK.",
+   "picks": [
+    {
+     "rank": 2,
+     "symbol": "DAC",
+     "name": "Danaos Corporation Common Stock",
+     "sector": "Industrials",
+     "close": 150.91,
+     "mcap": "$2.8B",
+     "composite": 1.0,
+     "factors": {
+      "value": 1.18,
+      "quality": 0.59,
+      "momentum": 0.78,
+      "low_vol": 1.96
+     },
+     "reasons": [
+      "conservatively financed (low debt)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 3,
+     "symbol": "PAGP",
+     "name": "Plains GP Holdings, L.P. - Class A Shares representing limit",
+     "sector": "Industrials",
+     "close": 26.05,
+     "mcap": "$5.2B",
+     "composite": 0.99,
+     "factors": {
+      "value": 1.14,
+      "quality": 0.22,
+      "momentum": 0.7,
+      "low_vol": 2.84
+     },
+     "reasons": [
+      "conservatively financed (low debt)",
+      "trades steadily (low volatility)"
+     ],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 8,
+     "symbol": "GSL",
+     "name": "Global Ship Lease Inc New Class A Common Shares",
+     "sector": "Industrials",
+     "close": 41.73,
+     "mcap": "$1.5B",
+     "composite": 0.94,
+     "factors": {
+      "value": 1.79,
+      "quality": 0.42,
+      "momentum": 0.45,
+      "low_vol": 1.57
+     },
+     "reasons": [
+      "priced low versus its book value",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 14,
+     "symbol": "CART",
+     "name": "Maplebear Inc. - Common Stock",
+     "sector": "Industrials",
+     "close": 56.36,
+     "mcap": "$13.3B",
+     "composite": 0.85,
+     "factors": {
+      "value": 0.31,
+      "quality": 1.22,
+      "momentum": 1.22,
+      "low_vol": 0.31
+     },
+     "reasons": [
+      "trades steadily (low volatility)",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 17,
+     "symbol": "KELYA",
+     "name": "Kelly Services, Inc. - Class A Common Stock",
+     "sector": "Industrials",
+     "close": 12.22,
+     "mcap": "$428.9M",
+     "composite": 0.84,
+     "factors": {
+      "value": 1.55,
+      "quality": 0.21,
+      "momentum": 1.1,
+      "low_vol": 0.38
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "strong return on assets",
+      "conservatively financed (low debt)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 26,
+     "symbol": "MIDD",
+     "name": "The Middleby Corporation - Common Stock",
+     "sector": "Industrials",
+     "close": 126.16,
+     "mcap": "$5.5B",
+     "composite": 0.79,
+     "factors": {
+      "value": 0.44,
+      "quality": 1.18,
+      "momentum": 0.58,
+      "low_vol": 0.99
+     },
+     "reasons": [
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 30,
+     "symbol": "CROX",
+     "name": "Crocs, Inc. - Common Stock",
+     "sector": "Industrials",
+     "close": 153.67,
+     "mcap": "$7.0B",
+     "composite": 0.77,
+     "factors": {
+      "value": 0.77,
+      "quality": 0.33,
+      "momentum": 1.63,
+      "low_vol": -0.09
+     },
+     "reasons": [
+      "highly profitable on its assets",
+      "strong return on assets",
+      "conservatively financed (low debt)",
+      "earnings backed by real cash flow"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 36,
+     "symbol": "TK",
+     "name": "Teekay Corporation Ltd. Common Stock",
+     "sector": "Industrials",
+     "close": 13.99,
+     "mcap": "$1.2B",
+     "composite": 0.75,
+     "factors": {
+      "value": 1.16,
+      "quality": 0.82,
+      "momentum": 0.46,
+      "low_vol": 0.51
+     },
+     "reasons": [
+      "highly profitable on its assets",
+      "strong return on assets",
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 37,
+     "symbol": "ZIM",
+     "name": "ZIM Integrated Shipping Services Ltd. Ordinary Shares",
+     "sector": "Industrials",
+     "close": 32.57,
+     "mcap": "$3.9B",
+     "composite": 0.75,
+     "factors": {
+      "value": 1.67,
+      "quality": 0.14,
+      "momentum": 0.92,
+      "low_vol": 0.07
+     },
+     "reasons": [],
+     "flags": []
+    },
+    {
+     "rank": 42,
+     "symbol": "ANDG",
+     "name": "Andersen Group Inc. Class A Common Stock",
+     "sector": "Industrials",
+     "close": 50.09,
+     "mcap": "$812.2M",
+     "composite": 0.73,
+     "factors": {
+      "value": 0.28,
+      "quality": 0.56,
+      "momentum": 1.91,
+      "low_vol": -0.52
+     },
+     "reasons": [
+      "strong return on assets",
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend",
+      "buying back its own shares"
+     ],
+     "flags": []
+    }
+   ]
+  },
+  "Financials": {
+   "commentary": "Financials: 492 stocks with complete factor data. Sector leaders: OPRT (#13 overall), EG (#15 overall) and TRV (#28 overall). The sector's strongest names lean on momentum and value. Its leaders are in strong uptrends (median 12-month return +49%). Caution: leverage runs high among these names (median liabilities at 78% of assets).",
+   "picks": [
+    {
+     "rank": 13,
+     "symbol": "OPRT",
+     "name": "Oportun Financial Corporation - common stock",
+     "sector": "Financials",
+     "close": 10.8,
+     "mcap": "$497.7M",
+     "composite": 0.87,
+     "factors": {
+      "value": 0.54,
+      "quality": 0.37,
+      "momentum": 2.69,
+      "low_vol": -1.24
+     },
+     "reasons": [
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 15,
+     "symbol": "EG",
+     "name": "Everest Group, Ltd. Common Stock",
+     "sector": "Financials",
+     "close": 402.44,
+     "mcap": "$14.9B",
+     "composite": 0.85,
+     "factors": {
+      "value": 1.06,
+      "quality": 0.83,
+      "momentum": 0.6,
+      "low_vol": 1.02
+     },
+     "reasons": [
+      "generates a lot of free cash for its price",
+      "in a strong 12-month uptrend",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 28,
+     "symbol": "TRV",
+     "name": "The Travelers Companies, Inc. Common Stock",
+     "sector": "Financials",
+     "close": 390.8,
+     "mcap": "$80.1B",
+     "composite": 0.78,
+     "factors": {
+      "value": 0.4,
+      "quality": 0.5,
+      "momentum": 1.15,
+      "low_vol": 1.21
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 31,
+     "symbol": "TIPT",
+     "name": "Tiptree Inc. - Common Stock",
+     "sector": "Financials",
+     "close": 16.76,
+     "mcap": "$610.5M",
+     "composite": 0.76,
+     "factors": {
+      "value": 1.66,
+      "quality": 1.26,
+      "momentum": -0.6,
+      "low_vol": 0.99
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "priced low versus its book value",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 43,
+     "symbol": "KINS",
+     "name": "Kingstone Companies, Inc - Common Stock",
+     "sector": "Financials",
+     "close": 20.7,
+     "mcap": "$299.8M",
+     "composite": 0.73,
+     "factors": {
+      "value": 0.39,
+      "quality": 0.63,
+      "momentum": 1.79,
+      "low_vol": -0.62
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "highly profitable on its assets",
+      "strong return on assets",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 44,
+     "symbol": "RNR",
+     "name": "RenaissanceRe Holdings Ltd. Common Stock",
+     "sector": "Financials",
+     "close": 323.63,
+     "mcap": "$13.1B",
+     "composite": 0.72,
+     "factors": {
+      "value": 1.2,
+      "quality": 0.54,
+      "momentum": 0.58,
+      "low_vol": 0.59
+     },
+     "reasons": [
+      "in a strong 12-month uptrend"
+     ],
+     "flags": [
+      "very volatile"
+     ]
+    },
+    {
+     "rank": 57,
+     "symbol": "BFH",
+     "name": "Bread Financial Holdings, Inc. Common Stock",
+     "sector": "Financials",
+     "close": 83.88,
+     "mcap": "$3.2B",
+     "composite": 0.7,
+     "factors": {
+      "value": 1.73,
+      "quality": 0.45,
+      "momentum": 0.79,
+      "low_vol": -0.66
+     },
+     "reasons": [
+      "priced low versus its book value",
+      "conservatively financed (low debt)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 68,
+     "symbol": "THG",
+     "name": "Hanover Insurance Group Inc",
+     "sector": "Financials",
+     "close": 235.61,
+     "mcap": "$8.1B",
+     "composite": 0.69,
+     "factors": {
+      "value": 0.25,
+      "quality": 0.42,
+      "momentum": 1.05,
+      "low_vol": 1.28
+     },
+     "reasons": [
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 74,
+     "symbol": "SLDE",
+     "name": "Slide Insurance Holdings, Inc. - Common Stock",
+     "sector": "Financials",
+     "close": 24.45,
+     "mcap": "$2.9B",
+     "composite": 0.69,
+     "factors": {
+      "value": 0.91,
+      "quality": 0.24,
+      "momentum": 1.59,
+      "low_vol": -0.59
+     },
+     "reasons": [
+      "priced low versus its book value",
+      "conservatively financed (low debt)"
+     ],
+     "flags": [
+      "very volatile"
+     ]
+    },
+    {
+     "rank": 93,
+     "symbol": "ATLO",
+     "name": "Ames National Corporation - Common Stock",
+     "sector": "Financials",
+     "close": 29.85,
+     "mcap": "$264.4M",
+     "composite": 0.66,
+     "factors": {
+      "value": 0.03,
+      "quality": 0.17,
+      "momentum": 1.31,
+      "low_vol": 1.39
+     },
+     "reasons": [
+      "generates a lot of free cash for its price",
+      "earnings backed by real cash flow"
+     ],
+     "flags": []
+    }
+   ]
+  },
+  "Healthcare": {
+   "commentary": "Healthcare: 467 stocks with complete factor data. Sector leaders: BDX (#11 overall), PGNY (#18 overall) and RPRX (#19 overall). The sector's strongest names lean on low-volatility and value. Its leaders are in strong uptrends (median 12-month return +59%). New in the sector's top ten: INFU.",
+   "picks": [
+    {
+     "rank": 11,
+     "symbol": "BDX",
+     "name": "Becton, Dickinson and Company Common Stock",
+     "sector": "Healthcare",
+     "close": 205.3,
+     "mcap": "$55.7B",
+     "composite": 0.89,
+     "factors": {
+      "value": 0.89,
+      "quality": 0.55,
+      "momentum": 0.7,
+      "low_vol": 2.0
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 18,
+     "symbol": "PGNY",
+     "name": "Progyny, Inc. - Common Stock",
+     "sector": "Healthcare",
+     "close": 36.97,
+     "mcap": "$2.7B",
+     "composite": 0.83,
+     "factors": {
+      "value": 0.92,
+      "quality": 0.86,
+      "momentum": 0.84,
+      "low_vol": 0.59
+     },
+     "reasons": [],
+     "flags": []
+    },
+    {
+     "rank": 19,
+     "symbol": "RPRX",
+     "name": "Royalty Pharma plc - Class A Ordinary Shares",
+     "sector": "Healthcare",
+     "close": 70.54,
+     "mcap": "$30.3B",
+     "composite": 0.82,
+     "factors": {
+      "value": 0.87,
+      "quality": 0.08,
+      "momentum": 0.69,
+      "low_vol": 2.46
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "priced low versus its book value",
+      "strong return on assets"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 23,
+     "symbol": "HAE",
+     "name": "Haemonetics Corporation Common Stock",
+     "sector": "Healthcare",
+     "close": 124.96,
+     "mcap": "$5.7B",
+     "composite": 0.8,
+     "factors": {
+      "value": 0.47,
+      "quality": 0.5,
+      "momentum": 1.29,
+      "low_vol": 0.99
+     },
+     "reasons": [
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 34,
+     "symbol": "UTMD",
+     "name": "Utah Medical Products, Inc. - Common Stock",
+     "sector": "Healthcare",
+     "close": 69.57,
+     "mcap": "$198.2M",
+     "composite": 0.75,
+     "factors": {
+      "value": 1.45,
+      "quality": 0.31,
+      "momentum": 0.15,
+      "low_vol": 1.66
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "priced low versus its book value",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 35,
+     "symbol": "INFU",
+     "name": "InfuSystems Holdings, Inc. Common Stock",
+     "sector": "Healthcare",
+     "close": 14.13,
+     "mcap": "$283.1M",
+     "composite": 0.75,
+     "factors": {
+      "value": 0.72,
+      "quality": 0.71,
+      "momentum": 0.97,
+      "low_vol": 0.45
+     },
+     "reasons": [
+      "trades steadily (low volatility)",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 39,
+     "symbol": "ABBV",
+     "name": "AbbVie Inc. Common Stock",
+     "sector": "Healthcare",
+     "close": 293.04,
+     "mcap": "$518.0B",
+     "composite": 0.74,
+     "factors": {
+      "value": 0.68,
+      "quality": 0.26,
+      "momentum": 0.52,
+      "low_vol": 2.23
+     },
+     "reasons": [
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 50,
+     "symbol": "PFE",
+     "name": "Pfizer, Inc. Common Stock",
+     "sector": "Healthcare",
+     "close": 28.05,
+     "mcap": "$159.9B",
+     "composite": 0.71,
+     "factors": {
+      "value": 0.82,
+      "quality": 0.15,
+      "momentum": 0.17,
+      "low_vol": 2.75
+     },
+     "reasons": [
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 51,
+     "symbol": "DCTH",
+     "name": "Delcath Systems, Inc. - Common Stock",
+     "sector": "Healthcare",
+     "close": 19.54,
+     "mcap": "$679.8M",
+     "composite": 0.71,
+     "factors": {
+      "value": 0.44,
+      "quality": 0.63,
+      "momentum": 1.24,
+      "low_vol": 0.28
+     },
+     "reasons": [
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 56,
+     "symbol": "EXEL",
+     "name": "Exelixis, Inc. - Common Stock",
+     "sector": "Healthcare",
+     "close": 68.49,
+     "mcap": "$16.7B",
+     "composite": 0.7,
+     "factors": {
+      "value": 0.74,
+      "quality": 0.36,
+      "momentum": 0.74,
+      "low_vol": 1.27
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "priced low versus its book value",
+      "strong return on assets"
+     ],
+     "flags": [
+      "earnings not backed by cash flow"
+     ]
+    }
+   ]
+  },
+  "Technology": {
+   "commentary": "Technology: 424 stocks with complete factor data. Sector leaders: SAIC (#10 overall), OSPN (#12 overall) and PBI (#20 overall). The sector's strongest names lean on momentum and low-volatility. Its leaders are in strong uptrends (median 12-month return +42%). New in the sector's top ten: CERT.",
+   "picks": [
+    {
+     "rank": 10,
+     "symbol": "SAIC",
+     "name": "Science Applications International Corporation - Common Stoc",
+     "sector": "Technology",
+     "close": 164.67,
+     "mcap": "$6.9B",
+     "composite": 0.9,
+     "factors": {
+      "value": 0.88,
+      "quality": 0.52,
+      "momentum": 1.08,
+      "low_vol": 1.33
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "priced low versus its book value",
+      "strong return on assets"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 12,
+     "symbol": "OSPN",
+     "name": "OneSpan Inc. - Common Stock",
+     "sector": "Technology",
+     "close": 25.15,
+     "mcap": "$927.9M",
+     "composite": 0.88,
+     "factors": {
+      "value": 0.73,
+      "quality": 0.45,
+      "momentum": 1.45,
+      "low_vol": 0.87
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 20,
+     "symbol": "PBI",
+     "name": "Pitney Bowes Inc. Common Stock",
+     "sector": "Technology",
+     "close": 14.91,
+     "mcap": "$2.0B",
+     "composite": 0.82,
+     "factors": {
+      "value": 1.79,
+      "quality": -0.22,
+      "momentum": 0.58,
+      "low_vol": 1.75
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 22,
+     "symbol": "RNG",
+     "name": "RingCentral, Inc. Class A Common Stock",
+     "sector": "Technology",
+     "close": 71.57,
+     "mcap": "$6.4B",
+     "composite": 0.82,
+     "factors": {
+      "value": 1.2,
+      "quality": 0.11,
+      "momentum": 1.71,
+      "low_vol": -0.19
+     },
+     "reasons": [],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 29,
+     "symbol": "DXC",
+     "name": "DXC Technology Company Common Stock ",
+     "sector": "Technology",
+     "close": 14.69,
+     "mcap": "$2.3B",
+     "composite": 0.77,
+     "factors": {
+      "value": 1.67,
+      "quality": 0.4,
+      "momentum": 0.68,
+      "low_vol": 0.19
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 33,
+     "symbol": "CERT",
+     "name": "Certara, Inc. - Common Stock",
+     "sector": "Technology",
+     "close": 10.27,
+     "mcap": "$1.6B",
+     "composite": 0.75,
+     "factors": {
+      "value": 0.45,
+      "quality": 0.6,
+      "momentum": 1.38,
+      "low_vol": 0.32
+     },
+     "reasons": [
+      "priced low versus its book value",
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 41,
+     "symbol": "MANH",
+     "name": "Manhattan Associates, Inc. - Common Stock",
+     "sector": "Technology",
+     "close": 248.5,
+     "mcap": "$14.4B",
+     "composite": 0.73,
+     "factors": {
+      "value": -0.39,
+      "quality": 1.22,
+      "momentum": 1.15,
+      "low_vol": 0.79
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "in a strong 12-month uptrend",
+      "buying back its own shares"
+     ],
+     "flags": [
+      "heavily indebted"
+     ]
+    },
+    {
+     "rank": 45,
+     "symbol": "BOX",
+     "name": "Box, Inc. Class A Common Stock",
+     "sector": "Technology",
+     "close": 46.97,
+     "mcap": "$6.5B",
+     "composite": 0.72,
+     "factors": {
+      "value": 0.56,
+      "quality": 0.33,
+      "momentum": 0.96,
+      "low_vol": 1.28
+     },
+     "reasons": [
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 59,
+     "symbol": "NEXN",
+     "name": "Nexxen International Ltd. - Ordinary Shares",
+     "sector": "Technology",
+     "close": 9.7,
+     "mcap": "$546.0M",
+     "composite": 0.7,
+     "factors": {
+      "value": 1.29,
+      "quality": 0.49,
+      "momentum": 0.22,
+      "low_vol": 1.09
+     },
+     "reasons": [
+      "earnings backed by real cash flow",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 67,
+     "symbol": "VNT",
+     "name": "Vontier Corporation Common Stock ",
+     "sector": "Technology",
+     "close": 43.02,
+     "mcap": "$5.7B",
+     "composite": 0.69,
+     "factors": {
+      "value": 0.92,
+      "quality": 0.14,
+      "momentum": 0.46,
+      "low_vol": 1.89
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    }
+   ]
+  },
+  "Consumer Discretionary": {
+   "commentary": "Consumer Discretionary: 278 stocks with complete factor data. Sector leaders: SHO (#5 overall), VNCE (#24 overall) and PRSU (#38 overall). The sector's strongest names lean on momentum and low-volatility. Its leaders are in strong uptrends (median 12-month return +69%). New in the sector's top ten: SBH.",
+   "picks": [
+    {
+     "rank": 5,
+     "symbol": "SHO",
+     "name": "Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc",
+     "sector": "Consumer Discretionary",
+     "close": 13.22,
+     "mcap": "$2.3B",
+     "composite": 0.98,
+     "factors": {
+      "value": 0.82,
+      "quality": 0.89,
+      "momentum": 0.56,
+      "low_vol": 2.27
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 24,
+     "symbol": "VNCE",
+     "name": "Vince Holding Corp. - Common Stock",
+     "sector": "Consumer Discretionary",
+     "close": 8.25,
+     "mcap": "$106.8M",
+     "composite": 0.79,
+     "factors": {
+      "value": 0.64,
+      "quality": 0.4,
+      "momentum": 2.75,
+      "low_vol": -2.09
+     },
+     "reasons": [
+      "trades steadily (low volatility)",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 38,
+     "symbol": "PRSU",
+     "name": "Pursuit Attractions and Hospitality, Inc. Common Stock",
+     "sector": "Consumer Discretionary",
+     "close": 52.36,
+     "mcap": "$1.4B",
+     "composite": 0.74,
+     "factors": {
+      "value": 0.16,
+      "quality": 0.87,
+      "momentum": 1.0,
+      "low_vol": 0.93
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 53,
+     "symbol": "GIC",
+     "name": "Global Industrial Company Common Stock",
+     "sector": "Consumer Discretionary",
+     "close": 45.11,
+     "mcap": "$1.7B",
+     "composite": 0.71,
+     "factors": {
+      "value": -0.08,
+      "quality": 0.44,
+      "momentum": 1.31,
+      "low_vol": 1.37
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 81,
+     "symbol": "WEYS",
+     "name": "Weyco Group, Inc. - Common Stock",
+     "sector": "Consumer Discretionary",
+     "close": 45.53,
+     "mcap": "$439.9M",
+     "composite": 0.68,
+     "factors": {
+      "value": 0.27,
+      "quality": 0.4,
+      "momentum": 1.55,
+      "low_vol": 0.15
+     },
+     "reasons": [
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 139,
+     "symbol": "KSS",
+     "name": "Kohl's Corporation Common Stock",
+     "sector": "Consumer Discretionary",
+     "close": 23.3,
+     "mcap": "$2.6B",
+     "composite": 0.61,
+     "factors": {
+      "value": 1.3,
+      "quality": 0.16,
+      "momentum": 1.26,
+      "low_vol": -0.95
+     },
+     "reasons": [
+      "trades steadily (low volatility)",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 168,
+     "symbol": "XHR",
+     "name": "Xenia Hotels & Resorts, Inc. Common Stock",
+     "sector": "Consumer Discretionary",
+     "close": 21.65,
+     "mcap": "$2.0B",
+     "composite": 0.58,
+     "factors": {
+      "value": 0.13,
+      "quality": 0.03,
+      "momentum": 1.06,
+      "low_vol": 1.44
+     },
+     "reasons": [
+      "generates a lot of free cash for its price",
+      "earnings backed by real cash flow",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 169,
+     "symbol": "SBH",
+     "name": "Sally Beauty Holdings, Inc. (Name to be changed from Sally H",
+     "sector": "Consumer Discretionary",
+     "close": 17.47,
+     "mcap": "$1.6B",
+     "composite": 0.58,
+     "factors": {
+      "value": 0.99,
+      "quality": 0.18,
+      "momentum": 0.98,
+      "low_vol": -0.12
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "priced low versus its book value",
+      "strong return on assets"
+     ],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 190,
+     "symbol": "PK",
+     "name": "Park Hotels & Resorts Inc. Common Stock ",
+     "sector": "Consumer Discretionary",
+     "close": 16.81,
+     "mcap": "$3.4B",
+     "composite": 0.56,
+     "factors": {
+      "value": -0.41,
+      "quality": 0.51,
+      "momentum": 1.17,
+      "low_vol": 1.06
+     },
+     "reasons": [],
+     "flags": []
+    },
+    {
+     "rank": 194,
+     "symbol": "JAKK",
+     "name": "JAKKS Pacific, Inc. - Common Stock",
+     "sector": "Consumer Discretionary",
+     "close": 32.77,
+     "mcap": "$377.5M",
+     "composite": 0.56,
+     "factors": {
+      "value": 0.16,
+      "quality": 0.1,
+      "momentum": 1.55,
+      "low_vol": 0.14
+     },
+     "reasons": [
+      "trades steadily (low volatility)",
+      "buying back its own shares"
+     ],
+     "flags": []
+    }
+   ]
+  },
+  "Materials": {
+   "commentary": "Materials: 183 stocks with complete factor data. Sector leaders: BSET (#1 overall), FLXS (#6 overall) and EBF (#7 overall). The sector's strongest names lean on momentum and low-volatility. Its leaders are in strong uptrends (median 12-month return +60%). New in the sector's top ten: CTVA and MLKN.",
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "BSET",
+     "name": "Bassett Furniture Industries, Incorporated - Common Stock",
+     "sector": "Materials",
+     "close": 19.07,
+     "mcap": "$165.0M",
+     "composite": 1.03,
+     "factors": {
+      "value": 0.45,
+      "quality": 0.53,
+      "momentum": 2.06,
+      "low_vol": 0.93
+     },
+     "reasons": [],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 6,
+     "symbol": "FLXS",
+     "name": "Flexsteel Industries, Inc. - Common Stock",
+     "sector": "Materials",
+     "close": 62.94,
+     "mcap": "$262.0M",
+     "composite": 0.98,
+     "factors": {
+      "value": 0.95,
+      "quality": 0.74,
+      "momentum": 1.68,
+      "low_vol": 0.1
+     },
+     "reasons": [
+      "conservatively financed (low debt)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 7,
+     "symbol": "EBF",
+     "name": "Ennis, Inc. Common Stock",
+     "sector": "Materials",
+     "close": 18.86,
+     "mcap": "$477.5M",
+     "composite": 0.95,
+     "factors": {
+      "value": 0.76,
+      "quality": 0.74,
+      "momentum": 0.66,
+      "low_vol": 2.28
+     },
+     "reasons": [
+      "priced low versus its book value",
+      "highly profitable on its assets",
+      "in a strong 12-month uptrend",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 21,
+     "symbol": "TREX",
+     "name": "Trex Company, Inc. Common Stock",
+     "sector": "Materials",
+     "close": 51.45,
+     "mcap": "$5.1B",
+     "composite": 0.82,
+     "factors": {
+      "value": 0.13,
+      "quality": 0.7,
+      "momentum": 1.58,
+      "low_vol": 0.65
+     },
+     "reasons": [
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 32,
+     "symbol": "DJCO",
+     "name": "Daily Journal Corp. (S.C.) - Common Stock",
+     "sector": "Materials",
+     "close": 497.45,
+     "mcap": "$685.5M",
+     "composite": 0.76,
+     "factors": {
+      "value": 0.38,
+      "quality": 0.36,
+      "momentum": 1.56,
+      "low_vol": 0.6
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "strong return on assets",
+      "earnings backed by real cash flow"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 60,
+     "symbol": "NRP",
+     "name": "Natural Resource Partners LP Limited Partnership",
+     "sector": "Materials",
+     "close": 117.47,
+     "mcap": "$1.6B",
+     "composite": 0.7,
+     "factors": {
+      "value": 0.22,
+      "quality": 0.44,
+      "momentum": 0.62,
+      "low_vol": 2.15
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 63,
+     "symbol": "ACCO",
+     "name": "Acco Brands Corporation Common Stock",
+     "sector": "Materials",
+     "close": 5.15,
+     "mcap": "$475.6M",
+     "composite": 0.7,
+     "factors": {
+      "value": 0.69,
+      "quality": -0.15,
+      "momentum": 1.68,
+      "low_vol": 0.44
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "priced low versus its book value",
+      "conservatively financed (low debt)",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 72,
+     "symbol": "CTVA",
+     "name": "Corteva, Inc. Common Stock ",
+     "sector": "Materials",
+     "close": 7.81,
+     "mcap": "$5.2B",
+     "composite": 0.69,
+     "factors": {
+      "value": 1.99,
+      "quality": -0.08,
+      "momentum": 0.44,
+      "low_vol": 0.56
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 77,
+     "symbol": "DD",
+     "name": "DuPont de Nemours, Inc. Common Stock",
+     "sector": "Materials",
+     "close": 152.06,
+     "mcap": "$20.2B",
+     "composite": 0.68,
+     "factors": {
+      "value": 0.48,
+      "quality": 0.47,
+      "momentum": 0.66,
+      "low_vol": 1.48
+     },
+     "reasons": [
+      "highly profitable on its assets",
+      "strong return on assets",
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 78,
+     "symbol": "MLKN",
+     "name": "MillerKnoll, Inc. - Common Stock",
+     "sector": "Materials",
+     "close": 18.13,
+     "mcap": "$1.2B",
+     "composite": 0.68,
+     "factors": {
+      "value": 0.5,
+      "quality": 0.04,
+      "momentum": 1.68,
+      "low_vol": 0.26
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "trades steadily (low volatility)",
+      "buying back its own shares"
+     ],
+     "flags": []
+    }
+   ]
+  },
+  "Real Estate": {
+   "commentary": "Real Estate: 157 stocks with complete factor data. Sector leaders: APLE (#4 overall), DRH (#27 overall) and HST (#40 overall). The sector's strongest names lean on momentum and value. Its leaders are in strong uptrends (median 12-month return +37%). New in the sector's top ten: IVT.",
+   "picks": [
+    {
+     "rank": 4,
+     "symbol": "APLE",
+     "name": "Apple Hospitality REIT, Inc. Common Shares",
+     "sector": "Real Estate",
+     "close": 19.81,
+     "mcap": "$4.7B",
+     "composite": 0.98,
+     "factors": {
+      "value": 0.24,
+      "quality": 0.7,
+      "momentum": 2.16,
+      "low_vol": 0.43
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 27,
+     "symbol": "DRH",
+     "name": "Diamondrock Hospitality Company - Common Stock",
+     "sector": "Real Estate",
+     "close": 14.78,
+     "mcap": "$3.0B",
+     "composite": 0.78,
+     "factors": {
+      "value": 0.15,
+      "quality": 0.37,
+      "momentum": 1.97,
+      "low_vol": 0.29
+     },
+     "reasons": [
+      "highly profitable on its assets",
+      "strong return on assets",
+      "in a strong 12-month uptrend",
+      "buying back its own shares"
+     ],
+     "flags": [
+      "earnings not backed by cash flow"
+     ]
+    },
+    {
+     "rank": 40,
+     "symbol": "HST",
+     "name": "Host Hotels & Resorts, Inc. - Common Stock",
+     "sector": "Real Estate",
+     "close": 25.28,
+     "mcap": "$17.3B",
+     "composite": 0.73,
+     "factors": {
+      "value": 0.09,
+      "quality": 0.56,
+      "momentum": 1.65,
+      "low_vol": 0.3
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 58,
+     "symbol": "KRG",
+     "name": "Kite Realty Group Trust Common Stock",
+     "sector": "Real Estate",
+     "close": 24.57,
+     "mcap": "$4.9B",
+     "composite": 0.7,
+     "factors": {
+      "value": 0.76,
+      "quality": 0.41,
+      "momentum": 0.45,
+      "low_vol": 1.69
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "strong return on assets",
+      "conservatively financed (low debt)",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": [
+      "earnings not backed by cash flow"
+     ]
+    },
+    {
+     "rank": 70,
+     "symbol": "CXW",
+     "name": "CoreCivic, Inc. Common Stock",
+     "sector": "Real Estate",
+     "close": 31.96,
+     "mcap": "$2.8B",
+     "composite": 0.69,
+     "factors": {
+      "value": 0.96,
+      "quality": -0.18,
+      "momentum": 2.36,
+      "low_vol": -1.35
+     },
+     "reasons": [
+      "generates a lot of free cash for its price",
+      "earnings backed by real cash flow",
+      "insiders are buying with their own money"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 122,
+     "symbol": "KIM",
+     "name": "Kimco Realty Corporation (HC) Common Stock",
+     "sector": "Real Estate",
+     "close": 25.0,
+     "mcap": "$16.8B",
+     "composite": 0.63,
+     "factors": {
+      "value": 0.12,
+      "quality": 0.19,
+      "momentum": 1.04,
+      "low_vol": 1.52
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "strong return on assets",
+      "trades steadily (low volatility)",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 142,
+     "symbol": "INN",
+     "name": "Summit Hotel Properties, Inc. Common Stock",
+     "sector": "Real Estate",
+     "close": 7.22,
+     "mcap": "$778.7M",
+     "composite": 0.6,
+     "factors": {
+      "value": 0.75,
+      "quality": 0.09,
+      "momentum": 1.72,
+      "low_vol": -0.85
+     },
+     "reasons": [
+      "in a strong 12-month uptrend",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 182,
+     "symbol": "IVT",
+     "name": "InvenTrust Properties Corp. Common Stock",
+     "sector": "Real Estate",
+     "close": 30.81,
+     "mcap": "$2.4B",
+     "composite": 0.57,
+     "factors": {
+      "value": -0.11,
+      "quality": 0.2,
+      "momentum": 0.59,
+      "low_vol": 2.36
+     },
+     "reasons": [
+      "generates a lot of free cash for its price",
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 196,
+     "symbol": "LTC",
+     "name": "LTC Properties, Inc. Common Stock",
+     "sector": "Real Estate",
+     "close": 43.04,
+     "mcap": "$2.4B",
+     "composite": 0.56,
+     "factors": {
+      "value": 0.11,
+      "quality": 0.22,
+      "momentum": 1.27,
+      "low_vol": 0.55
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "priced low versus its book value",
+      "strong return on assets",
+      "buying back its own shares"
+     ],
+     "flags": [
+      "earnings not backed by cash flow"
+     ]
+    },
+    {
+     "rank": 228,
+     "symbol": "MRP",
+     "name": "Millrose Properties, Inc. Class A Common Stock",
+     "sector": "Real Estate",
+     "close": 24.0,
+     "mcap": "$4.0B",
+     "composite": 0.53,
+     "factors": {
+      "value": 1.65,
+      "quality": 0.75,
+      "momentum": -0.1,
+      "low_vol": -0.47
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "highly profitable on its assets",
+      "buying back its own shares"
+     ],
+     "flags": []
+    }
+   ]
+  },
+  "Utilities": {
+   "commentary": "Utilities: 86 stocks with complete factor data. Sector leaders: GNE (#9 overall), EPD (#49 overall) and OGE (#61 overall). The sector's strongest names lean on momentum and low-volatility. Its leaders are trending up (median 12-month return +21%).",
+   "picks": [
+    {
+     "rank": 9,
+     "symbol": "GNE",
+     "name": "Genie Energy Ltd. Class B Common Stock Stock",
+     "sector": "Utilities",
+     "close": 19.05,
+     "mcap": "$500.6M",
+     "composite": 0.91,
+     "factors": {
+      "value": 0.91,
+      "quality": 0.73,
+      "momentum": 1.68,
+      "low_vol": -0.28
+     },
+     "reasons": [
+      "conservatively financed (low debt)"
+     ],
+     "flags": [
+      "very volatile",
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 49,
+     "symbol": "EPD",
+     "name": "Enterprise Products Partners L.P. Common Stock",
+     "sector": "Utilities",
+     "close": 36.93,
+     "mcap": "$79.6B",
+     "composite": 0.71,
+     "factors": {
+      "value": 0.94,
+      "quality": 0.73,
+      "momentum": 0.54,
+      "low_vol": 0.65
+     },
+     "reasons": [
+      "earnings backed by real cash flow",
+      "buying back its own shares",
+      "growing with discipline, not empire-building",
+      "insiders are buying with their own money"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 61,
+     "symbol": "OGE",
+     "name": "OGE Energy Corp Common Stock",
+     "sector": "Utilities",
+     "close": 50.98,
+     "mcap": "$10.5B",
+     "composite": 0.7,
+     "factors": {
+      "value": 0.23,
+      "quality": 0.76,
+      "momentum": 0.65,
+      "low_vol": 1.47
+     },
+     "reasons": [
+      "conservatively financed (low debt)",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 88,
+     "symbol": "RSG",
+     "name": "Republic Services, Inc. Common Stock",
+     "sector": "Utilities",
+     "close": 246.58,
+     "mcap": "$75.1B",
+     "composite": 0.67,
+     "factors": {
+      "value": -0.09,
+      "quality": 0.92,
+      "momentum": 1.18,
+      "low_vol": 0.38
+     },
+     "reasons": [
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 123,
+     "symbol": "EE",
+     "name": "Excelerate Energy, Inc. Class A Common Stock",
+     "sector": "Utilities",
+     "close": 38.72,
+     "mcap": "$1.2B",
+     "composite": 0.63,
+     "factors": {
+      "value": 1.35,
+      "quality": 0.52,
+      "momentum": 0.78,
+      "low_vol": -0.67
+     },
+     "reasons": [
+      "conservatively financed (low debt)",
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 257,
+     "symbol": "WTRG",
+     "name": "Essential Utilities, Inc. Common Stock",
+     "sector": "Utilities",
+     "close": 47.66,
+     "mcap": "$13.6B",
+     "composite": 0.52,
+     "factors": {
+      "value": 0.03,
+      "quality": 0.59,
+      "momentum": 1.04,
+      "low_vol": 0.13
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "strong return on assets",
+      "trades steadily (low volatility)",
+      "growing revenue quickly"
+     ],
+     "flags": [
+      "earnings not backed by cash flow"
+     ]
+    },
+    {
+     "rank": 277,
+     "symbol": "EVRG",
+     "name": "Evergy, Inc. - Common Stock",
+     "sector": "Utilities",
+     "close": 83.56,
+     "mcap": "$19.3B",
+     "composite": 0.5,
+     "factors": {
+      "value": 0.12,
+      "quality": 0.11,
+      "momentum": 0.66,
+      "low_vol": 1.63
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "strong return on assets",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 299,
+     "symbol": "ED",
+     "name": "Consolidated Edison, Inc. Common Stock",
+     "sector": "Utilities",
+     "close": 118.77,
+     "mcap": "$44.1B",
+     "composite": 0.5,
+     "factors": {
+      "value": 0.09,
+      "quality": -0.02,
+      "momentum": 1.0,
+      "low_vol": 1.19
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "priced low versus its book value",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 353,
+     "symbol": "FE",
+     "name": "FirstEnergy Corp. Common Stock",
+     "sector": "Utilities",
+     "close": 45.57,
+     "mcap": "$26.4B",
+     "composite": 0.47,
+     "factors": {
+      "value": 0.58,
+      "quality": 0.03,
+      "momentum": 0.13,
+      "low_vol": 1.84
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "strong return on assets",
+      "earnings backed by real cash flow"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 399,
+     "symbol": "UGI",
+     "name": "UGI Corporation Common Stock",
+     "sector": "Utilities",
+     "close": 32.55,
+     "mcap": "$7.0B",
+     "composite": 0.45,
+     "factors": {
+      "value": 0.99,
+      "quality": 0.07,
+      "momentum": 0.68,
+      "low_vol": -0.15
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "trades steadily (low volatility)",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    }
+   ]
+  },
+  "Energy": {
+   "commentary": "Energy: 78 stocks with complete factor data. Sector leaders: APA (#16 overall), MPC (#148 overall) and VLO (#152 overall). The sector's strongest names lean on momentum and low-volatility. Its leaders are in strong uptrends (median 12-month return +67%).",
+   "picks": [
+    {
+     "rank": 16,
+     "symbol": "APA",
+     "name": "APA Corporation - Common Stock",
+     "sector": "Energy",
+     "close": 43.58,
+     "mcap": "$14.6B",
+     "composite": 0.85,
+     "factors": {
+      "value": 0.73,
+      "quality": 0.61,
+      "momentum": 1.61,
+      "low_vol": -0.03
+     },
+     "reasons": [
+      "strong return on assets",
+      "trades steadily (low volatility)",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 148,
+     "symbol": "MPC",
+     "name": "Marathon Petroleum Corporation Common Stock",
+     "sector": "Energy",
+     "close": 358.23,
+     "mcap": "$97.5B",
+     "composite": 0.6,
+     "factors": {
+      "value": 0.1,
+      "quality": -0.4,
+      "momentum": 2.15,
+      "low_vol": 0.32
+     },
+     "reasons": [
+      "priced low versus its book value",
+      "trades steadily (low volatility)",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 152,
+     "symbol": "VLO",
+     "name": "Valero Energy Corporation Common Stock",
+     "sector": "Energy",
+     "close": 345.05,
+     "mcap": "$96.2B",
+     "composite": 0.59,
+     "factors": {
+      "value": 0.11,
+      "quality": -0.08,
+      "momentum": 1.87,
+      "low_vol": 0.21
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "in a strong 12-month uptrend",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": [
+      "very volatile",
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 155,
+     "symbol": "PSX",
+     "name": "Phillips 66 Common Stock",
+     "sector": "Energy",
+     "close": 246.03,
+     "mcap": "$96.0B",
+     "composite": 0.59,
+     "factors": {
+      "value": 0.0,
+      "quality": -0.29,
+      "momentum": 1.81,
+      "low_vol": 0.88
+     },
+     "reasons": [
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 160,
+     "symbol": "CHRD",
+     "name": "Chord Energy Corporation - Common Stock",
+     "sector": "Energy",
+     "close": 123.93,
+     "mcap": "$6.6B",
+     "composite": 0.58,
+     "factors": {
+      "value": 1.21,
+      "quality": 0.15,
+      "momentum": 0.72,
+      "low_vol": 0.13
+     },
+     "reasons": [
+      "strong return on assets",
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 191,
+     "symbol": "CVX",
+     "name": "Chevron Corporation Common Stock",
+     "sector": "Energy",
+     "close": 210.08,
+     "mcap": "$412.9B",
+     "composite": 0.56,
+     "factors": {
+      "value": -0.01,
+      "quality": 0.08,
+      "momentum": 0.73,
+      "low_vol": 2.16
+     },
+     "reasons": [
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 212,
+     "symbol": "EOG",
+     "name": "EOG Resources, Inc. Common Stock",
+     "sector": "Energy",
+     "close": 147.93,
+     "mcap": "$76.7B",
+     "composite": 0.54,
+     "factors": {
+      "value": 0.31,
+      "quality": 0.18,
+      "momentum": 0.81,
+      "low_vol": 1.13
+     },
+     "reasons": [
+      "priced low versus its book value",
+      "conservatively financed (low debt)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 245,
+     "symbol": "COP",
+     "name": "ConocoPhillips Common Stock",
+     "sector": "Energy",
+     "close": 135.2,
+     "mcap": "$159.9B",
+     "composite": 0.53,
+     "factors": {
+      "value": 0.17,
+      "quality": 0.1,
+      "momentum": 1.01,
+      "low_vol": 1.0
+     },
+     "reasons": [
+      "strong return on assets",
+      "conservatively financed (low debt)",
+      "in a strong 12-month uptrend",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 333,
+     "symbol": "PR",
+     "name": "Permian Resources Corporation Class A Common Stock",
+     "sector": "Energy",
+     "close": 21.08,
+     "mcap": "$17.7B",
+     "composite": 0.48,
+     "factors": {
+      "value": 0.02,
+      "quality": 0.18,
+      "momentum": 1.09,
+      "low_vol": 0.63
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 456,
+     "symbol": "TTE",
+     "name": "TotalEnergies SE Ordinary Shares",
+     "sector": "Energy",
+     "close": 85.82,
+     "mcap": "$189.4B",
+     "composite": 0.43,
+     "factors": {
+      "value": 0.03,
+      "quality": 0.07,
+      "momentum": 0.36,
+      "low_vol": 1.95
+     },
+     "reasons": [
+      "earnings backed by real cash flow",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    }
+   ]
+  },
+  "Consumer Staples": {
+   "commentary": "Consumer Staples: 63 stocks with complete factor data. Sector leaders: SENEA (#25 overall), IPAR (#159 overall) and EPC (#250 overall). The sector's strongest names lean on momentum and quality. Its leaders are in strong uptrends (median 12-month return +39%). New in the sector's top ten: SAM, BUD and ELF.",
+   "picks": [
+    {
+     "rank": 25,
+     "symbol": "SENEA",
+     "name": "Seneca Foods Corp. - Class A Common Stock",
+     "sector": "Consumer Staples",
+     "close": 34.91,
+     "mcap": "$241.3M",
+     "composite": 0.79,
+     "factors": {
+      "value": 1.65,
+      "quality": 0.66,
+      "momentum": 0.83,
+      "low_vol": -0.47
+     },
+     "reasons": [
+      "in a strong 12-month uptrend",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 159,
+     "symbol": "IPAR",
+     "name": "Interparfums, Inc. - Common Stock",
+     "sector": "Consumer Staples",
+     "close": 134.54,
+     "mcap": "$4.3B",
+     "composite": 0.58,
+     "factors": {
+      "value": -0.09,
+      "quality": 0.29,
+      "momentum": 1.54,
+      "low_vol": 0.36
+     },
+     "reasons": [
+      "strong return on assets",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 250,
+     "symbol": "EPC",
+     "name": "Edgewell Personal Care Company Common Stock",
+     "sector": "Consumer Staples",
+     "close": 26.73,
+     "mcap": "$1.2B",
+     "composite": 0.52,
+     "factors": {
+      "value": 0.34,
+      "quality": -0.11,
+      "momentum": 1.82,
+      "low_vol": -0.51
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": [
+      "heavily indebted"
+     ]
+    },
+    {
+     "rank": 271,
+     "symbol": "MO",
+     "name": "Altria Group, Inc.",
+     "sector": "Consumer Staples",
+     "close": 77.32,
+     "mcap": "$128.6B",
+     "composite": 0.51,
+     "factors": {
+      "value": 0.45,
+      "quality": 0.28,
+      "momentum": 0.55,
+      "low_vol": 0.96
+     },
+     "reasons": [
+      "conservatively financed (low debt)",
+      "in a strong 12-month uptrend",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 380,
+     "symbol": "FIZZ",
+     "name": "National Beverage Corp. - Common Stock",
+     "sector": "Consumer Staples",
+     "close": 39.61,
+     "mcap": "$3.7B",
+     "composite": 0.46,
+     "factors": {
+      "value": -0.33,
+      "quality": 1.06,
+      "momentum": 0.48,
+      "low_vol": 0.51
+     },
+     "reasons": [
+      "generates a lot of free cash for its price",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 465,
+     "symbol": "CHD",
+     "name": "Church & Dwight Company, Inc. Common Stock",
+     "sector": "Consumer Staples",
+     "close": 111.66,
+     "mcap": "$26.4B",
+     "composite": 0.42,
+     "factors": {
+      "value": -0.12,
+      "quality": 0.15,
+      "momentum": 0.58,
+      "low_vol": 1.55
+     },
+     "reasons": [
+      "conservatively financed (low debt)",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 602,
+     "symbol": "SAM",
+     "name": "Boston Beer Company, Inc. (The) Common Stock",
+     "sector": "Consumer Staples",
+     "close": 215.09,
+     "mcap": "$2.4B",
+     "composite": 0.38,
+     "factors": {
+      "value": 0.52,
+      "quality": 0.68,
+      "momentum": 0.29,
+      "low_vol": -0.29
+     },
+     "reasons": [
+      "strong return on assets",
+      "conservatively financed (low debt)",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": [
+      "insiders selling heavily"
+     ]
+    },
+    {
+     "rank": 654,
+     "symbol": "JJSF",
+     "name": "J & J Snack Foods Corp. - Common Stock",
+     "sector": "Consumer Staples",
+     "close": 91.34,
+     "mcap": "$1.7B",
+     "composite": 0.36,
+     "factors": {
+      "value": 0.28,
+      "quality": 0.54,
+      "momentum": 0.49,
+      "low_vol": -0.15
+     },
+     "reasons": [
+      "in a strong 12-month uptrend",
+      "insiders are buying with their own money"
+     ],
+     "flags": [
+      "heavily indebted",
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 685,
+     "symbol": "BUD",
+     "name": "Anheuser-Busch Inbev SA Sponsored ADR (Belgium)",
+     "sector": "Consumer Staples",
+     "close": 76.9,
+     "mcap": "$138.2B",
+     "composite": 0.35,
+     "factors": {
+      "value": 0.52,
+      "quality": -0.22,
+      "momentum": 0.43,
+      "low_vol": 1.01
+     },
+     "reasons": [
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 703,
+     "symbol": "ELF",
+     "name": "e.l.f. Beauty, Inc. Common Stock",
+     "sector": "Consumer Staples",
+     "close": 113.82,
+     "mcap": "$6.7B",
+     "composite": 0.34,
+     "factors": {
+      "value": -0.39,
+      "quality": -0.18,
+      "momentum": 2.06,
+      "low_vol": -0.86
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price"
+     ],
+     "flags": []
+    }
+   ]
+  },
+  "Communication": {
+   "commentary": "Communication: 51 stocks with complete factor data. Sector leaders: ZD (#129 overall), IDT (#199 overall) and VSNT (#225 overall). The sector's strongest names lean on value and momentum. Its leaders are in strong uptrends (median 12-month return +29%).",
+   "picks": [
+    {
+     "rank": 129,
+     "symbol": "ZD",
+     "name": "Ziff Davis, Inc. - Common Stock",
+     "sector": "Communication",
+     "close": 50.21,
+     "mcap": "$1.7B",
+     "composite": 0.62,
+     "factors": {
+      "value": 1.31,
+      "quality": 0.23,
+      "momentum": 0.87,
+      "low_vol": -0.27
+     },
+     "reasons": [
+      "strong return on assets",
+      "in a strong 12-month uptrend",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 199,
+     "symbol": "IDT",
+     "name": "IDT Corporation Class B Common Stock",
+     "sector": "Communication",
+     "close": 78.98,
+     "mcap": "$2.0B",
+     "composite": 0.55,
+     "factors": {
+      "value": -0.22,
+      "quality": 0.12,
+      "momentum": 1.31,
+      "low_vol": 1.2
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "strong return on assets",
+      "in a strong 12-month uptrend",
+      "buying back its own shares"
+     ],
+     "flags": [
+      "earnings not backed by cash flow"
+     ]
+    },
+    {
+     "rank": 225,
+     "symbol": "VSNT",
+     "name": "Versant Media Group, Inc. - Class A Common Stock",
+     "sector": "Communication",
+     "close": 37.72,
+     "mcap": "$5.2B",
+     "composite": 0.54,
+     "factors": {
+      "value": 1.15,
+      "quality": 0.93,
+      "momentum": -0.23,
+      "low_vol": 0.27
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "strong return on assets",
+      "conservatively financed (low debt)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 261,
+     "symbol": "IHS",
+     "name": "IHS Holding Limited Ordinary Shares",
+     "sector": "Communication",
+     "close": 8.48,
+     "mcap": "$2.8B",
+     "composite": 0.51,
+     "factors": {
+      "value": 0.6,
+      "quality": -0.12,
+      "momentum": 0.33,
+      "low_vol": 1.99
+     },
+     "reasons": [
+      "highly profitable on its assets",
+      "strong return on assets",
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 278,
+     "symbol": "SIRI",
+     "name": "SiriusXM Holdings Inc. - Common Stock",
+     "sector": "Communication",
+     "close": 32.25,
+     "mcap": "$10.9B",
+     "composite": 0.5,
+     "factors": {
+      "value": 0.53,
+      "quality": -0.07,
+      "momentum": 0.88,
+      "low_vol": 0.87
+     },
+     "reasons": [
+      "generates a lot of free cash for its price",
+      "priced low versus its book value",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 297,
+     "symbol": "SPOK",
+     "name": "Spok Holdings, Inc. - Common Stock",
+     "sector": "Communication",
+     "close": 10.4,
+     "mcap": "$217.7M",
+     "composite": 0.5,
+     "factors": {
+      "value": 0.39,
+      "quality": 0.58,
+      "momentum": 0.29,
+      "low_vol": 0.93
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "strong return on assets"
+     ],
+     "flags": [
+      "earnings not backed by cash flow"
+     ]
+    },
+    {
+     "rank": 367,
+     "symbol": "CMCSA",
+     "name": "Comcast Corporation - Class A Common Stock",
+     "sector": "Communication",
+     "close": 26.28,
+     "mcap": "$97.2B",
+     "composite": 0.46,
+     "factors": {
+      "value": 0.92,
+      "quality": 0.34,
+      "momentum": 0.09,
+      "low_vol": 0.71
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "highly profitable on its assets",
+      "strong return on assets"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 372,
+     "symbol": "AMCX",
+     "name": "AMC Global Media Inc. - Class A Common Stock",
+     "sector": "Communication",
+     "close": 9.62,
+     "mcap": "$427.3M",
+     "composite": 0.46,
+     "factors": {
+      "value": 1.18,
+      "quality": 0.31,
+      "momentum": 0.33,
+      "low_vol": -0.15
+     },
+     "reasons": [
+      "highly profitable on its assets",
+      "strong return on assets",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": [
+      "earnings not backed by cash flow"
+     ]
+    },
+    {
+     "rank": 489,
+     "symbol": "MCS",
+     "name": "Marcus Corporation (The) Common Stock",
+     "sector": "Communication",
+     "close": 26.95,
+     "mcap": "$839.7M",
+     "composite": 0.42,
+     "factors": {
+      "value": -0.01,
+      "quality": -0.16,
+      "momentum": 1.33,
+      "low_vol": 0.48
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "trades steadily (low volatility)",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 536,
+     "symbol": "GTN",
+     "name": "Gray Media, Inc. Common Stock",
+     "sector": "Communication",
+     "close": 7.33,
+     "mcap": "$711.0M",
+     "composite": 0.4,
+     "factors": {
+      "value": 0.97,
+      "quality": -0.11,
+      "momentum": 0.92,
+      "low_vol": -0.57
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
+     ],
+     "flags": [
+      "heavily indebted",
+      "thinly traded"
+     ]
+    }
+   ]
+  },
+  "Other": {
+   "commentary": "Other: 39 stocks with complete factor data. Sector leaders: MOV (#301 overall), FOSL (#321 overall) and OBDC (#412 overall). The sector's strongest names lean on momentum and quality. Its leaders are trending up (median 12-month return +10%). New in the sector's top ten: HTGC.",
+   "picks": [
+    {
+     "rank": 301,
+     "symbol": "MOV",
+     "name": "Movado Group Inc. Common Stock",
+     "sector": "Other",
+     "close": 27.45,
+     "mcap": "$610.6M",
+     "composite": 0.5,
+     "factors": {
+      "value": 0.03,
+      "quality": 0.46,
+      "momentum": 1.63,
+      "low_vol": -0.93
+     },
+     "reasons": [
+      "conservatively financed (low debt)",
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 321,
+     "symbol": "FOSL",
+     "name": "Fossil Group, Inc. - Common Stock",
+     "sector": "Other",
+     "close": 9.45,
+     "mcap": "$565.2M",
+     "composite": 0.48,
+     "factors": {
+      "value": -1.05,
+      "quality": 1.0,
+      "momentum": 2.29,
+      "low_vol": -1.6
+     },
+     "reasons": [
+      "priced low versus its book value",
+      "in a strong 12-month uptrend",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 412,
+     "symbol": "OBDC",
+     "name": "Blue Owl Capital Corporation Common Stock",
+     "sector": "Other",
+     "close": 10.22,
+     "mcap": "$5.0B",
+     "composite": 0.45,
+     "factors": {
+      "value": 0.76,
+      "quality": 0.52,
+      "momentum": 0.4,
+      "low_vol": -0.14
+     },
+     "reasons": [
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 735,
+     "symbol": "BBDC",
+     "name": "Barings BDC, Inc. Common Stock",
+     "sector": "Other",
+     "close": 7.82,
+     "mcap": "$818.8M",
+     "composite": 0.33,
+     "factors": {
+      "value": 0.44,
+      "quality": 0.11,
+      "momentum": 0.54,
+      "low_vol": 0.17
+     },
+     "reasons": [
+      "strong return on assets",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 744,
+     "symbol": "ATNI",
+     "name": "ATN International, Inc. - Common Stock",
+     "sector": "Other",
+     "close": 28.48,
+     "mcap": "$438.7M",
+     "composite": 0.33,
+     "factors": {
+      "value": 0.6,
+      "quality": -0.23,
+      "momentum": 1.41,
+      "low_vol": -1.2
+     },
+     "reasons": [
+      "trades steadily (low volatility)"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 808,
+     "symbol": "CBC",
+     "name": "Central Bancompany, Inc. - Class A Common Stock",
+     "sector": "Other",
+     "close": 33.4,
+     "mcap": "$8.0B",
+     "composite": 0.3,
+     "factors": {
+      "value": -0.57,
+      "quality": -0.29,
+      "momentum": 1.71,
+      "low_vol": 0.08
+     },
+     "reasons": [
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend",
+      "growing with discipline, not empire-building"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 890,
+     "symbol": "IMAX",
+     "name": "Imax Corporation Common Stock",
+     "sector": "Other",
+     "close": 50.95,
+     "mcap": "$2.8B",
+     "composite": 0.26,
+     "factors": {
+      "value": -0.52,
+      "quality": 0.17,
+      "momentum": 1.63,
+      "low_vol": -0.98
+     },
+     "reasons": [
+      "conservatively financed (low debt)",
+      "trades steadily (low volatility)"
+     ],
+     "flags": [
+      "thinly traded"
+     ]
+    },
+    {
+     "rank": 979,
+     "symbol": "GSBD",
+     "name": "Goldman Sachs BDC, Inc. Common Stock",
+     "sector": "Other",
+     "close": 7.04,
+     "mcap": "$781.8M",
+     "composite": 0.24,
+     "factors": {
+      "value": 0.65,
+      "quality": 0.4,
+      "momentum": 0.05,
+      "low_vol": -0.39
+     },
+     "reasons": [
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "buying back its own shares"
+     ],
+     "flags": []
+    },
+    {
+     "rank": 1274,
+     "symbol": "HTGC",
+     "name": "Hercules Capital, Inc. Common Stock",
+     "sector": "Other",
+     "close": 15.18,
+     "mcap": "$2.9B",
+     "composite": 0.13,
+     "factors": {
+      "value": -0.23,
+      "quality": 0.14,
+      "momentum": 0.58,
+      "low_vol": -0.17
+     },
+     "reasons": [
+      "conservatively financed (low debt)",
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend"
+     ],
+     "flags": [
+      "heavily diluting shareholders"
+     ]
+    },
+    {
+     "rank": 1290,
+     "symbol": "MAIN",
+     "name": "Main Street Capital Corporation Common Stock",
+     "sector": "Other",
+     "close": 55.81,
+     "mcap": "$5.2B",
+     "composite": 0.13,
+     "factors": {
+      "value": -0.29,
+      "quality": 0.07,
+      "momentum": 0.7,
+      "low_vol": -0.2
+     },
+     "reasons": [
+      "in a strong 12-month uptrend"
+     ],
+     "flags": []
+    }
+   ]
+  }
+ },
+ "track": [
+  {
+   "date": "2026-08-31",
+   "horizon": 21,
+   "top": -1.19,
+   "median": -5.12,
+   "spread": 3.93,
+   "p": 0.0
+  },
+  {
+   "date": "2026-08-31",
+   "horizon": 63,
+   "top": -1.12,
+   "median": -6.53,
+   "spread": 5.41,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-02",
+   "horizon": 21,
+   "top": -1.81,
+   "median": -5.33,
+   "spread": 3.52,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-02",
+   "horizon": 63,
+   "top": -0.8,
+   "median": -6.3,
+   "spread": 5.51,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-03",
+   "horizon": 21,
+   "top": -2.58,
+   "median": -6.41,
+   "spread": 3.83,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-03",
+   "horizon": 63,
+   "top": -0.81,
+   "median": -6.79,
+   "spread": 5.98,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-04",
+   "horizon": 21,
+   "top": -0.96,
+   "median": -5.48,
+   "spread": 4.52,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-04",
+   "horizon": 63,
+   "top": -0.53,
+   "median": -6.95,
+   "spread": 6.42,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-08",
+   "horizon": 21,
+   "top": -0.04,
+   "median": -4.35,
+   "spread": 4.31,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-08",
+   "horizon": 63,
+   "top": -0.09,
+   "median": -6.45,
+   "spread": 6.35,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-09",
+   "horizon": 21,
+   "top": 0.06,
+   "median": -3.2,
+   "spread": 3.25,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-09",
+   "horizon": 63,
+   "top": 0.14,
+   "median": -6.82,
+   "spread": 6.96,
+   "p": 0.001
+  },
+  {
+   "date": "2026-09-10",
+   "horizon": 21,
+   "top": -0.22,
+   "median": -3.55,
+   "spread": 3.33,
+   "p": 0.001
+  },
+  {
+   "date": "2026-09-10",
+   "horizon": 63,
+   "top": 0.38,
+   "median": -6.56,
+   "spread": 6.94,
+   "p": 0.001
+  },
+  {
+   "date": "2026-09-11",
+   "horizon": 21,
+   "top": -0.17,
+   "median": -3.51,
+   "spread": 3.34,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-11",
+   "horizon": 63,
+   "top": -0.98,
+   "median": -6.59,
+   "spread": 5.62,
+   "p": 0.002
+  },
+  {
+   "date": "2026-09-14",
+   "horizon": 21,
+   "top": -0.02,
+   "median": -3.48,
+   "spread": 3.46,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-14",
+   "horizon": 63,
+   "top": -2.25,
+   "median": -9.13,
+   "spread": 6.88,
+   "p": 0.001
+  },
+  {
+   "date": "2026-09-15",
+   "horizon": 21,
+   "top": -0.45,
+   "median": -3.07,
+   "spread": 2.63,
+   "p": 0.006
+  },
+  {
+   "date": "2026-09-16",
+   "horizon": 21,
+   "top": 0.21,
+   "median": -2.21,
+   "spread": 2.42,
+   "p": 0.001
+  },
+  {
+   "date": "2026-09-17",
+   "horizon": 21,
+   "top": -1.0,
+   "median": -3.04,
+   "spread": 2.04,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-18",
+   "horizon": 21,
+   "top": -0.53,
+   "median": -2.7,
+   "spread": 2.17,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-22",
+   "horizon": 21,
+   "top": 0.69,
+   "median": -2.46,
+   "spread": 3.15,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-23",
+   "horizon": 21,
+   "top": 1.5,
+   "median": -1.09,
+   "spread": 2.59,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-24",
+   "horizon": 21,
+   "top": 2.36,
+   "median": -0.43,
+   "spread": 2.79,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-25",
+   "horizon": 21,
+   "top": 2.46,
+   "median": -0.62,
+   "spread": 3.08,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-28",
+   "horizon": 21,
+   "top": 2.67,
+   "median": 0.5,
+   "spread": 2.17,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-29",
+   "horizon": 21,
+   "top": 3.19,
+   "median": 1.02,
+   "spread": 2.17,
+   "p": 0.0
+  },
+  {
+   "date": "2026-09-30",
+   "horizon": 21,
+   "top": 4.4,
+   "median": 2.7,
+   "spread": 1.7,
+   "p": 0.001
+  },
+  {
+   "date": "2026-10-01",
+   "horizon": 21,
+   "top": 2.09,
+   "median": 1.6,
+   "spread": 0.5,
+   "p": 0.009
+  },
+  {
+   "date": "2026-10-05",
+   "horizon": 21,
+   "top": 0.38,
+   "median": 0.87,
+   "spread": -0.49,
+   "p": 0.06
+  },
+  {
+   "date": "2026-10-06",
+   "horizon": 21,
+   "top": 1.51,
+   "median": 2.7,
+   "spread": -1.19,
+   "p": 0.267
+  },
+  {
+   "date": "2026-10-07",
+   "horizon": 21,
+   "top": -1.04,
+   "median": 0.29,
+   "spread": -1.33,
+   "p": 0.17
+  },
+  {
+   "date": "2026-10-08",
+   "horizon": 21,
+   "top": -2.16,
+   "median": 0.36,
+   "spread": -2.53,
+   "p": 0.621
+  },
+  {
+   "date": "2026-10-12",
+   "horizon": 21,
+   "top": -0.11,
+   "median": 1.77,
+   "spread": -1.88,
+   "p": 0.698
+  },
+  {
+   "date": "2026-10-13",
+   "horizon": 21,
+   "top": 0.7,
+   "median": 2.62,
+   "spread": -1.91,
+   "p": 0.869
+  },
+  {
+   "date": "2026-10-15",
+   "horizon": 21,
+   "top": 0.11,
+   "median": 0.78,
+   "spread": -0.67,
+   "p": 0.351
+  },
+  {
+   "date": "2026-10-16",
+   "horizon": 21,
+   "top": -0.09,
+   "median": 0.49,
+   "spread": -0.59,
+   "p": 0.457
+  },
+  {
+   "date": "2026-10-19",
+   "horizon": 21,
+   "top": -1.24,
+   "median": -0.44,
+   "spread": -0.79,
+   "p": 0.201
+  },
+  {
+   "date": "2026-10-20",
+   "horizon": 21,
+   "top": -2.82,
+   "median": -1.86,
+   "spread": -0.96,
+   "p": 0.279
+  },
+  {
+   "date": "2026-10-23",
+   "horizon": 21,
+   "top": -3.99,
+   "median": -4.0,
+   "spread": 0.01,
+   "p": 0.115
+  },
+  {
+   "date": "2026-10-26",
+   "horizon": 21,
+   "top": -3.95,
+   "median": -3.72,
+   "spread": -0.23,
+   "p": 0.168
+  },
+  {
+   "date": "2026-10-27",
+   "horizon": 21,
+   "top": -3.73,
+   "median": -3.7,
+   "spread": -0.03,
+   "p": 0.079
+  },
+  {
+   "date": "2026-10-28",
+   "horizon": 21,
+   "top": -2.79,
+   "median": -2.32,
+   "spread": -0.47,
+   "p": 0.088
+  },
+  {
+   "date": "2026-10-29",
+   "horizon": 21,
+   "top": -3.76,
+   "median": -3.26,
+   "spread": -0.5,
+   "p": 0.092
+  },
+  {
+   "date": "2026-11-02",
+   "horizon": 21,
+   "top": -2.54,
+   "median": -2.38,
+   "spread": -0.16,
+   "p": 0.657
+  },
+  {
+   "date": "2026-11-04",
+   "horizon": 21,
+   "top": -3.13,
+   "median": -3.17,
+   "spread": 0.05,
+   "p": 0.429
+  },
+  {
+   "date": "2026-11-05",
+   "horizon": 21,
+   "top": 1.44,
+   "median": 0.0,
+   "spread": 1.44,
+   "p": 0.254
+  },
+  {
+   "date": "2026-11-06",
+   "horizon": 21,
+   "top": 1.25,
+   "median": -1.61,
+   "spread": 2.86,
+   "p": 0.001
+  },
+  {
+   "date": "2026-11-09",
+   "horizon": 21,
+   "top": -0.34,
+   "median": -4.45,
+   "spread": 4.11,
+   "p": 0.0
+  },
+  {
+   "date": "2026-11-10",
+   "horizon": 21,
+   "top": -0.38,
+   "median": -3.29,
+   "spread": 2.91,
+   "p": 0.001
+  },
+  {
+   "date": "2026-11-11",
+   "horizon": 21,
+   "top": -3.98,
+   "median": -6.83,
+   "spread": 2.85,
+   "p": 0.006
+  }
+ ],
+ "factor_ics": {
+  "low_vol": {
+   "mean": 0.3677,
+   "n": 9
+  },
+  "momentum": {
+   "mean": 0.0091,
+   "n": 9
+  },
+  "quality": {
+   "mean": 0.1207,
+   "n": 9
+  },
+  "value": {
+   "mean": 0.2411,
+   "n": 9
+  }
+ },
+ "weight_history": [],
+ "scan_history": [
+  {
+   "scan_date": "2026-08-31",
+   "scored_size": 3468,
+   "full_coverage": 3247
+  },
+  {
+   "scan_date": "2026-09-02",
+   "scored_size": 3461,
+   "full_coverage": 3242
+  },
+  {
+   "scan_date": "2026-09-03",
+   "scored_size": 3462,
+   "full_coverage": 3242
+  },
+  {
+   "scan_date": "2026-09-04",
+   "scored_size": 3464,
+   "full_coverage": 3245
+  },
+  {
+   "scan_date": "2026-09-08",
+   "scored_size": 3459,
+   "full_coverage": 3243
+  },
+  {
+   "scan_date": "2026-09-09",
+   "scored_size": 3460,
+   "full_coverage": 3247
+  },
+  {
+   "scan_date": "2026-09-10",
+   "scored_size": 3459,
+   "full_coverage": 3244
+  },
+  {
+   "scan_date": "2026-09-11",
+   "scored_size": 3459,
+   "full_coverage": 3243
+  },
+  {
+   "scan_date": "2026-09-14",
+   "scored_size": 3458,
+   "full_coverage": 3242
+  },
+  {
+   "scan_date": "2026-09-15",
+   "scored_size": 3450,
+   "full_coverage": 3235
+  },
+  {
+   "scan_date": "2026-09-16",
+   "scored_size": 3441,
+   "full_coverage": 3226
+  },
+  {
+   "scan_date": "2026-09-17",
+   "scored_size": 3443,
+   "full_coverage": 3230
+  },
+  {
+   "scan_date": "2026-09-18",
+   "scored_size": 3442,
+   "full_coverage": 3230
+  },
+  {
+   "scan_date": "2026-09-22",
+   "scored_size": 3449,
+   "full_coverage": 3234
+  },
+  {
+   "scan_date": "2026-09-23",
+   "scored_size": 3445,
+   "full_coverage": 3230
+  },
+  {
+   "scan_date": "2026-09-24",
+   "scored_size": 3440,
+   "full_coverage": 3221
+  },
+  {
+   "scan_date": "2026-09-25",
+   "scored_size": 3435,
+   "full_coverage": 3217
+  },
+  {
+   "scan_date": "2026-09-28",
+   "scored_size": 3429,
+   "full_coverage": 3211
+  },
+  {
+   "scan_date": "2026-09-29",
+   "scored_size": 3422,
+   "full_coverage": 3207
+  },
+  {
+   "scan_date": "2026-09-30",
+   "scored_size": 3422,
+   "full_coverage": 3208
+  },
+  {
+   "scan_date": "2026-10-01",
+   "scored_size": 3418,
+   "full_coverage": 3202
+  },
+  {
+   "scan_date": "2026-10-05",
+   "scored_size": 3420,
+   "full_coverage": 3202
+  },
+  {
+   "scan_date": "2026-10-06",
+   "scored_size": 3416,
+   "full_coverage": 3199
+  },
+  {
+   "scan_date": "2026-10-07",
+   "scored_size": 3414,
+   "full_coverage": 3196
+  },
+  {
+   "scan_date": "2026-10-08",
+   "scored_size": 3413,
+   "full_coverage": 3196
+  },
+  {
+   "scan_date": "2026-10-12",
+   "scored_size": 3415,
+   "full_coverage": 3197
+  },
+  {
+   "scan_date": "2026-10-13",
+   "scored_size": 3405,
+   "full_coverage": 3189
+  },
+  {
+   "scan_date": "2026-10-15",
+   "scored_size": 3395,
+   "full_coverage": 3178
+  },
+  {
+   "scan_date": "2026-10-16",
+   "scored_size": 3386,
+   "full_coverage": 2941
+  },
+  {
+   "scan_date": "2026-10-19",
+   "scored_size": 3388,
+   "full_coverage": 3003
+  },
+  {
+   "scan_date": "2026-10-20",
+   "scored_size": 3393,
+   "full_coverage": 3010
+  },
+  {
+   "scan_date": "2026-10-23",
+   "scored_size": 3378,
+   "full_coverage": 2996
+  },
+  {
+   "scan_date": "2026-10-26",
+   "scored_size": 3379,
+   "full_coverage": 2997
+  },
+  {
+   "scan_date": "2026-10-27",
+   "scored_size": 3390,
+   "full_coverage": 3006
+  },
+  {
+   "scan_date": "2026-10-28",
+   "scored_size": 3395,
+   "full_coverage": 3010
+  },
+  {
+   "scan_date": "2026-10-29",
+   "scored_size": 3395,
+   "full_coverage": 3011
+  },
+  {
+   "scan_date": "2026-11-02",
+   "scored_size": 3374,
+   "full_coverage": 2987
+  },
+  {
+   "scan_date": "2026-11-04",
+   "scored_size": 3377,
+   "full_coverage": 2990
+  },
+  {
+   "scan_date": "2026-11-05",
+   "scored_size": 3352,
+   "full_coverage": 2965
+  },
+  {
+   "scan_date": "2026-11-06",
+   "scored_size": 3359,
+   "full_coverage": 2971
+  },
+  {
+   "scan_date": "2026-11-09",
+   "scored_size": 3358,
+   "full_coverage": 2966
+  },
+  {
+   "scan_date": "2026-11-10",
+   "scored_size": 3352,
+   "full_coverage": 2960
+  },
+  {
+   "scan_date": "2026-11-11",
+   "scored_size": 3354,
+   "full_coverage": 2963
+  },
+  {
+   "scan_date": "2026-11-12",
+   "scored_size": 3344,
+   "full_coverage": 2953
+  },
+  {
+   "scan_date": "2026-11-13",
+   "scored_size": 3337,
+   "full_coverage": 2946
+  },
+  {
+   "scan_date": "2026-11-16",
+   "scored_size": 3323,
+   "full_coverage": 2935
+  },
+  {
+   "scan_date": "2026-11-17",
+   "scored_size": 3316,
+   "full_coverage": 2929
+  },
+  {
+   "scan_date": "2026-11-18",
+   "scored_size": 3310,
+   "full_coverage": 2924
+  },
+  {
+   "scan_date": "2026-11-19",
+   "scored_size": 3308,
+   "full_coverage": 2923
+  },
+  {
+   "scan_date": "2026-11-20",
+   "scored_size": 3288,
+   "full_coverage": 2905
+  },
+  {
+   "scan_date": "2026-11-23",
+   "scored_size": 3302,
+   "full_coverage": 2916
+  },
+  {
+   "scan_date": "2026-11-24",
+   "scored_size": 3308,
+   "full_coverage": 2925
+  },
+  {
+   "scan_date": "2026-11-25",
+   "scored_size": 3307,
+   "full_coverage": 2919
+  },
+  {
+   "scan_date": "2026-11-27",
+   "scored_size": 3315,
+   "full_coverage": 2927
+  },
+  {
+   "scan_date": "2026-12-01",
+   "scored_size": 3335,
+   "full_coverage": 2940
+  },
+  {
+   "scan_date": "2026-12-03",
+   "scored_size": 3344,
+   "full_coverage": 2950
+  },
+  {
+   "scan_date": "2026-12-04",
+   "scored_size": 3330,
+   "full_coverage": 2935
+  },
+  {
+   "scan_date": "2026-12-07",
+   "scored_size": 3323,
+   "full_coverage": 2927
+  },
+  {
+   "scan_date": "2026-12-08",
+   "scored_size": 3317,
+   "full_coverage": 2924
+  },
+  {
+   "scan_date": "2026-12-09",
+   "scored_size": 3324,
+   "full_coverage": 2933
+  },
+  {
+   "scan_date": "2026-12-10",
+   "scored_size": 3313,
+   "full_coverage": 2918
+  }
+ ],
+ "horizons": [
+  21,
+  63,
+  126
+ ],
+ "primary_horizon": 63
+}
