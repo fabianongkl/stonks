@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:44:46",
+ "generated": "2026-12-16T14:03:04",
  "scan_date": "2026-12-15",
  "universe_size": 5248,
  "scored_size": 3301,
@@ -1140,28 +1140,6 @@
   },
   {
    "rank": 55,
-   "symbol": "MEOH",
-   "name": "Methanex Corporation - Common Stock",
-   "sector": "Materials",
-   "close": 56.03,
-   "mcap": "$4.3B",
-   "composite": 0.71,
-   "factors": {
-    "value": 0.69,
-    "quality": 0.35,
-    "momentum": 1.37,
-    "low_vol": 0.17
-   },
-   "reasons": [
-    "cheap versus its earnings",
-    "generates a lot of free cash for its price",
-    "trades steadily (low volatility)",
-    "buying back its own shares"
-   ],
-   "flags": []
-  },
-  {
-   "rank": 56,
    "symbol": "KINS",
    "name": "Kingstone Companies, Inc - Common Stock",
    "sector": "Financials",
@@ -1173,6 +1151,28 @@
     "quality": 0.63,
     "momentum": 1.72,
     "low_vol": -0.64
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
+    "trades steadily (low volatility)",
+    "buying back its own shares"
+   ],
+   "flags": []
+  },
+  {
+   "rank": 56,
+   "symbol": "MEOH",
+   "name": "Methanex Corporation - Common Stock",
+   "sector": "Materials",
+   "close": 56.03,
+   "mcap": "$4.3B",
+   "composite": 0.71,
+   "factors": {
+    "value": 0.69,
+    "quality": 0.35,
+    "momentum": 1.37,
+    "low_vol": 0.15
    },
    "reasons": [
     "priced low versus its book value",
@@ -1680,25 +1680,6 @@
   },
   {
    "rank": 81,
-   "symbol": "RSG",
-   "name": "Republic Services, Inc. Common Stock",
-   "sector": "Utilities",
-   "close": 240.72,
-   "mcap": "$73.3B",
-   "composite": 0.68,
-   "factors": {
-    "value": -0.09,
-    "quality": 0.92,
-    "momentum": 1.21,
-    "low_vol": 0.4
-   },
-   "reasons": [
-    "in a strong 12-month uptrend"
-   ],
-   "flags": []
-  },
-  {
-   "rank": 82,
    "symbol": "INMD",
    "name": "InMode Ltd.  - Ordinary Shares",
    "sector": "Healthcare",
@@ -1712,14 +1693,12 @@
     "low_vol": 1.47
    },
    "reasons": [
-    "generates a lot of free cash for its price",
-    "earnings backed by real cash flow",
     "in a strong 12-month uptrend"
    ],
    "flags": []
   },
   {
-   "rank": 83,
+   "rank": 82,
    "symbol": "DFIN",
    "name": "Donnelley Financial Solutions, Inc. Common Stock ",
    "sector": "Industrials",
@@ -1743,7 +1722,7 @@
    ]
   },
   {
-   "rank": 84,
+   "rank": 83,
    "symbol": "CDNA",
    "name": "CareDx, Inc. - Common Stock",
    "sector": "Healthcare",
@@ -1765,7 +1744,7 @@
    ]
   },
   {
-   "rank": 85,
+   "rank": 84,
    "symbol": "TFX",
    "name": "Teleflex Incorporated Common Stock",
    "sector": "Healthcare",
@@ -1779,17 +1758,14 @@
     "low_vol": 1.1
    },
    "reasons": [
-    "cheap versus its earnings",
-    "strong return on assets",
-    "in a strong 12-month uptrend",
-    "buying back its own shares"
+    "generates a lot of free cash for its price",
+    "earnings backed by real cash flow",
+    "in a strong 12-month uptrend"
    ],
-   "flags": [
-    "earnings not backed by cash flow"
-   ]
+   "flags": []
   },
   {
-   "rank": 86,
+   "rank": 85,
    "symbol": "ACU",
    "name": "Acme United Corporation. Common Stock",
    "sector": "Industrials",
@@ -1801,6 +1777,30 @@
     "quality": 0.26,
     "momentum": 1.57,
     "low_vol": 1.29
+   },
+   "reasons": [
+    "cheap versus its earnings",
+    "strong return on assets",
+    "in a strong 12-month uptrend",
+    "buying back its own shares"
+   ],
+   "flags": [
+    "earnings not backed by cash flow"
+   ]
+  },
+  {
+   "rank": 86,
+   "symbol": "RSG",
+   "name": "Republic Services, Inc. Common Stock",
+   "sector": "Utilities",
+   "close": 240.72,
+   "mcap": "$73.3B",
+   "composite": 0.67,
+   "factors": {
+    "value": -0.09,
+    "quality": 0.92,
+    "momentum": 1.21,
+    "low_vol": 0.38
    },
    "reasons": [
     "buying back its own shares",
@@ -1865,7 +1865,10 @@
     "low_vol": -0.74
    },
    "reasons": [
-    "trades steadily (low volatility)"
+    "conservatively financed (low debt)",
+    "in a strong 12-month uptrend",
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
    ],
    "flags": []
   },
@@ -1884,8 +1887,7 @@
     "low_vol": 2.0
    },
    "reasons": [
-    "conservatively financed (low debt)",
-    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)",
     "buying back its own shares",
     "growing with discipline, not empire-building"
    ],
@@ -1906,9 +1908,10 @@
     "low_vol": -0.51
    },
    "reasons": [
+    "cheap versus its earnings",
+    "generates a lot of free cash for its price",
     "trades steadily (low volatility)",
-    "buying back its own shares",
-    "growing with discipline, not empire-building"
+    "buying back its own shares"
    ],
    "flags": []
   },
@@ -1927,10 +1930,9 @@
     "low_vol": 0.41
    },
    "reasons": [
-    "cheap versus its earnings",
     "generates a lot of free cash for its price",
-    "trades steadily (low volatility)",
-    "buying back its own shares"
+    "buying back its own shares",
+    "growing with discipline, not empire-building"
    ],
    "flags": []
   },
@@ -1949,9 +1951,7 @@
     "low_vol": 1.36
    },
    "reasons": [
-    "generates a lot of free cash for its price",
-    "buying back its own shares",
-    "growing with discipline, not empire-building"
+    "trades steadily (low volatility)"
    ],
    "flags": []
   },
@@ -2427,7 +2427,7 @@
      "flags": []
     },
     {
-     "rank": 56,
+     "rank": 55,
      "symbol": "KINS",
      "name": "Kingstone Companies, Inc - Common Stock",
      "sector": "Financials",
@@ -2441,12 +2441,12 @@
       "low_vol": -0.64
      },
      "reasons": [
-      "priced low versus its book value",
-      "trades steadily (low volatility)"
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "trades steadily (low volatility)",
+      "buying back its own shares"
      ],
-     "flags": [
-      "thinly traded"
-     ]
+     "flags": []
     },
     {
      "rank": 59,
@@ -2523,10 +2523,12 @@
       "low_vol": 1.19
      },
      "reasons": [
-      "cheap versus its earnings",
+      "conservatively financed (low debt)",
       "trades steadily (low volatility)"
      ],
-     "flags": []
+     "flags": [
+      "thinly traded"
+     ]
     }
    ]
   },
@@ -3055,8 +3057,10 @@
       "low_vol": -2.02
      },
      "reasons": [
-      "growing with discipline, not empire-building",
-      "insiders are buying with their own money"
+      "highly profitable on its assets",
+      "strong return on assets",
+      "in a strong 12-month uptrend",
+      "buying back its own shares"
      ],
      "flags": []
     },
@@ -3156,13 +3160,10 @@
      },
      "reasons": [
       "cheap versus its earnings",
-      "highly profitable on its assets",
-      "strong return on assets",
-      "in a strong 12-month uptrend"
+      "trades steadily (low volatility)",
+      "buying back its own shares"
      ],
-     "flags": [
-      "earnings not backed by cash flow"
-     ]
+     "flags": []
     }
    ]
   },
@@ -3309,7 +3310,7 @@
      "flags": []
     },
     {
-     "rank": 55,
+     "rank": 56,
      "symbol": "MEOH",
      "name": "Methanex Corporation - Common Stock",
      "sector": "Materials",
@@ -3320,15 +3321,15 @@
       "value": 0.69,
       "quality": 0.35,
       "momentum": 1.37,
-      "low_vol": 0.17
+      "low_vol": 0.15
      },
      "reasons": [
-      "cheap versus its earnings",
-      "generates a lot of free cash for its price",
-      "trades steadily (low volatility)",
-      "buying back its own shares"
+      "priced low versus its book value",
+      "trades steadily (low volatility)"
      ],
-     "flags": []
+     "flags": [
+      "thinly traded"
+     ]
     },
     {
      "rank": 58,
@@ -3570,7 +3571,7 @@
      "flags": []
     },
     {
-     "rank": 246,
+     "rank": 251,
      "symbol": "IIPR",
      "name": "Innovative Industrial Properties, Inc. Common Stock",
      "sector": "Real Estate",
@@ -3581,12 +3582,17 @@
       "value": 1.07,
       "quality": 0.55,
       "momentum": 0.68,
-      "low_vol": -0.68
+      "low_vol": -0.7
      },
      "reasons": [
-      "in a strong 12-month uptrend"
+      "cheap versus its earnings",
+      "in a strong 12-month uptrend",
+      "growing with discipline, not empire-building"
      ],
-     "flags": []
+     "flags": [
+      "very volatile",
+      "thinly traded"
+     ]
     }
    ]
   },
@@ -3658,21 +3664,22 @@
      "flags": []
     },
     {
-     "rank": 81,
+     "rank": 86,
      "symbol": "RSG",
      "name": "Republic Services, Inc. Common Stock",
      "sector": "Utilities",
      "close": 240.72,
      "mcap": "$73.3B",
-     "composite": 0.68,
+     "composite": 0.67,
      "factors": {
       "value": -0.09,
       "quality": 0.92,
       "momentum": 1.21,
-      "low_vol": 0.4
+      "low_vol": 0.38
      },
      "reasons": [
-      "in a strong 12-month uptrend"
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
      ],
      "flags": []
     },
@@ -3692,13 +3699,9 @@
      },
      "reasons": [
       "cheap versus its earnings",
-      "highly profitable on its assets",
-      "strong return on assets",
-      "in a strong 12-month uptrend"
+      "trades steadily (low volatility)"
      ],
-     "flags": [
-      "earnings not backed by cash flow"
-     ]
+     "flags": []
     },
     {
      "rank": 233,
@@ -3743,7 +3746,7 @@
      "flags": []
     },
     {
-     "rank": 283,
+     "rank": 282,
      "symbol": "ED",
      "name": "Consolidated Edison, Inc. Common Stock",
      "sector": "Utilities",
@@ -3756,15 +3759,11 @@
       "momentum": 1.03,
       "low_vol": 1.23
      },
-     "reasons": [
-      "earnings backed by real cash flow",
-      "growing revenue quickly",
-      "buying back its own shares"
-     ],
+     "reasons": [],
      "flags": []
     },
     {
-     "rank": 327,
+     "rank": 326,
      "symbol": "LNG",
      "name": "Cheniere Energy, Inc. Common Stock",
      "sector": "Utilities",
@@ -3778,10 +3777,8 @@
       "low_vol": -0.4
      },
      "reasons": [
-      "cheap versus its earnings",
-      "generates a lot of free cash for its price",
-      "priced low versus its book value",
-      "trades steadily (low volatility)"
+      "in a strong 12-month uptrend",
+      "growing with discipline, not empire-building"
      ],
      "flags": []
     },
@@ -3800,7 +3797,7 @@
       "low_vol": 1.72
      },
      "reasons": [
-      "trades steadily (low volatility)"
+      "strong return on assets"
      ],
      "flags": []
     }
@@ -3905,12 +3902,11 @@
       "low_vol": 2.16
      },
      "reasons": [
-      "strong return on assets",
-      "in a strong 12-month uptrend",
-      "trades steadily (low volatility)",
-      "buying back its own shares"
+      "conservatively financed (low debt)"
      ],
-     "flags": []
+     "flags": [
+      "very volatile"
+     ]
     },
     {
      "rank": 211,
@@ -4058,8 +4054,8 @@
      "reasons": [
       "cheap versus its earnings",
       "generates a lot of free cash for its price",
-      "trades steadily (low volatility)",
-      "buying back its own shares"
+      "priced low versus its book value",
+      "growing revenue quickly"
      ],
      "flags": []
     },
@@ -4098,12 +4094,13 @@
       "low_vol": 1.55
      },
      "reasons": [
-      "strong return on assets"
+      "in a strong 12-month uptrend",
+      "growing revenue quickly"
      ],
      "flags": []
     },
     {
-     "rank": 421,
+     "rank": 420,
      "symbol": "FIZZ",
      "name": "National Beverage Corp. - Common Stock",
      "sector": "Consumer Staples",
@@ -4117,7 +4114,8 @@
       "low_vol": 0.36
      },
      "reasons": [
-      "growing with discipline, not empire-building"
+      "trades steadily (low volatility)",
+      "growing revenue quickly"
      ],
      "flags": []
     },
@@ -4439,14 +4437,19 @@
       "low_vol": 0.48
      },
      "reasons": [
-      "trades steadily (low volatility)"
+      "cheap versus its earnings",
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)",
+      "insiders are buying with their own money"
      ],
-     "flags": []
+     "flags": [
+      "thinly traded"
+     ]
     }
    ]
   },
   "Other": {
-   "commentary": "Other: 39 stocks with complete factor data. Sector leaders: MOV (#311 overall), FOSL (#338 overall) and OBDC (#420 overall). The sector's strongest names lean on momentum and quality. Its leaders are in strong uptrends (median 12-month return +34%).",
+   "commentary": "Other: 39 stocks with complete factor data. Sector leaders: MOV (#311 overall), FOSL (#338 overall) and OBDC (#432 overall). The sector's strongest names lean on momentum and quality. Its leaders are in strong uptrends (median 12-month return +34%).",
    "picks": [
     {
      "rank": 311,
@@ -4490,22 +4493,23 @@
      "flags": []
     },
     {
-     "rank": 420,
+     "rank": 432,
      "symbol": "OBDC",
      "name": "Blue Owl Capital Corporation Common Stock",
      "sector": "Other",
      "close": 10.19,
      "mcap": "$5.0B",
-     "composite": 0.45,
+     "composite": 0.44,
      "factors": {
       "value": 0.79,
       "quality": 0.51,
       "momentum": 0.38,
-      "low_vol": -0.12
+      "low_vol": -0.16
      },
      "reasons": [
-      "trades steadily (low volatility)",
-      "growing revenue quickly"
+      "highly profitable on its assets",
+      "strong return on assets",
+      "insiders are buying with their own money"
      ],
      "flags": []
     },
@@ -4545,7 +4549,7 @@
       "low_vol": 0.19
      },
      "reasons": [
-      "trades steadily (low volatility)"
+      "conservatively financed (low debt)"
      ],
      "flags": []
     },
@@ -4565,8 +4569,9 @@
      },
      "reasons": [
       "conservatively financed (low debt)",
+      "earnings backed by real cash flow",
       "in a strong 12-month uptrend",
-      "buying back its own shares"
+      "insiders are buying with their own money"
      ],
      "flags": [
       "very volatile"
@@ -4606,9 +4611,14 @@
       "low_vol": -0.35
      },
      "reasons": [
-      "priced low versus its book value"
+      "cheap versus its earnings",
+      "strong return on assets",
+      "trades steadily (low volatility)",
+      "growing revenue quickly"
      ],
-     "flags": []
+     "flags": [
+      "earnings not backed by cash flow"
+     ]
     },
     {
      "rank": 1180,
@@ -4626,16 +4636,13 @@
      },
      "reasons": [
       "cheap versus its earnings",
-      "highly profitable on its assets",
-      "buying back its own shares",
-      "growing with discipline, not empire-building"
+      "generates a lot of free cash for its price",
+      "priced low versus its book value"
      ],
-     "flags": [
-      "heavily indebted"
-     ]
+     "flags": []
     },
     {
-     "rank": 1228,
+     "rank": 1227,
      "symbol": "BBCP",
      "name": "Concrete Pumping Holdings, Inc.  - Common Stock",
      "sector": "Other",
@@ -4649,9 +4656,13 @@
       "low_vol": -1.13
      },
      "reasons": [
-      "trades steadily (low volatility)"
+      "generates a lot of free cash for its price",
+      "trades steadily (low volatility)",
+      "buying back its own shares"
      ],
-     "flags": []
+     "flags": [
+      "heavily indebted"
+     ]
     }
    ]
   }
