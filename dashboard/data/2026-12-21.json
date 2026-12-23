@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T09:55:54",
+ "generated": "2026-12-23T09:39:40",
  "scan_date": "2026-12-21",
- "universe_size": 5243,
+ "universe_size": 5242,
  "scored_size": 3314,
  "full_coverage": 2917,
  "weights": {
@@ -484,7 +484,7 @@
    "composite": 0.82,
    "factors": {
     "value": 1.66,
-    "quality": 0.13,
+    "quality": 0.14,
     "momentum": 1.13,
     "low_vol": 0.15
    },
@@ -886,8 +886,9 @@
     "low_vol": 0.62
    },
    "reasons": [
-    "in a strong 12-month uptrend",
-    "trades steadily (low volatility)"
+    "strong return on assets",
+    "earnings backed by real cash flow",
+    "in a strong 12-month uptrend"
    ],
    "flags": []
   },
@@ -906,9 +907,8 @@
     "low_vol": -0.67
    },
    "reasons": [
-    "strong return on assets",
-    "earnings backed by real cash flow",
-    "in a strong 12-month uptrend"
+    "in a strong 12-month uptrend",
+    "trades steadily (low volatility)"
    ],
    "flags": []
   },
@@ -1720,17 +1720,17 @@
   },
   {
    "rank": 82,
-   "symbol": "DHT",
-   "name": "DHT Holdings, Inc.",
-   "sector": "Industrials",
-   "close": 22.45,
-   "mcap": "$3.6B",
+   "symbol": "NECB",
+   "name": "NorthEast Community Bancorp, Inc. - Common Stock",
+   "sector": "Financials",
+   "close": 25.89,
+   "mcap": "$356.5M",
    "composite": 0.69,
    "factors": {
-    "value": 0.26,
-    "quality": 0.73,
-    "momentum": 1.26,
-    "low_vol": 0.22
+    "value": 0.77,
+    "quality": -0.0,
+    "momentum": 1.17,
+    "low_vol": 1.02
    },
    "reasons": [
     "priced low versus its book value",
@@ -1744,17 +1744,17 @@
   },
   {
    "rank": 83,
-   "symbol": "NECB",
-   "name": "NorthEast Community Bancorp, Inc. - Common Stock",
-   "sector": "Financials",
-   "close": 25.89,
-   "mcap": "$356.5M",
+   "symbol": "DHT",
+   "name": "DHT Holdings, Inc.",
+   "sector": "Industrials",
+   "close": 22.45,
+   "mcap": "$3.6B",
    "composite": 0.69,
    "factors": {
-    "value": 0.77,
-    "quality": -0.0,
-    "momentum": 1.17,
-    "low_vol": 1.02
+    "value": 0.26,
+    "quality": 0.73,
+    "momentum": 1.26,
+    "low_vol": 0.22
    },
    "reasons": [
     "in a strong 12-month uptrend"
@@ -1886,17 +1886,17 @@
   },
   {
    "rank": 90,
-   "symbol": "RSKD",
-   "name": "Riskified Ltd. Class A Ordinary Shares",
+   "symbol": "VISN",
+   "name": "Vistance Networks, Inc.  - Common Stock",
    "sector": "Industrials",
-   "close": 10.64,
-   "mcap": "$1.7B",
+   "close": 4.56,
+   "mcap": "$928.3M",
    "composite": 0.68,
    "factors": {
-    "value": -0.23,
-    "quality": 0.54,
-    "momentum": 1.99,
-    "low_vol": -0.14
+    "value": 2.0,
+    "quality": 0.85,
+    "momentum": -0.13,
+    "low_vol": -0.21
    },
    "reasons": [
     "cheap versus its earnings",
@@ -1908,17 +1908,17 @@
   },
   {
    "rank": 91,
-   "symbol": "VISN",
-   "name": "Vistance Networks, Inc.  - Common Stock",
+   "symbol": "RSKD",
+   "name": "Riskified Ltd. Class A Ordinary Shares",
    "sector": "Industrials",
-   "close": 4.56,
-   "mcap": "$928.3M",
+   "close": 10.64,
+   "mcap": "$1.7B",
    "composite": 0.68,
    "factors": {
-    "value": 1.99,
-    "quality": 0.85,
-    "momentum": -0.13,
-    "low_vol": -0.21
+    "value": -0.23,
+    "quality": 0.54,
+    "momentum": 1.99,
+    "low_vol": -0.14
    },
    "reasons": [
     "in a strong 12-month uptrend"
@@ -2236,7 +2236,7 @@
      "composite": 0.82,
      "factors": {
       "value": 1.66,
-      "quality": 0.13,
+      "quality": 0.14,
       "momentum": 1.13,
       "low_vol": 0.15
      },
@@ -2454,9 +2454,8 @@
       "low_vol": -0.67
      },
      "reasons": [
-      "strong return on assets",
-      "earnings backed by real cash flow",
-      "in a strong 12-month uptrend"
+      "in a strong 12-month uptrend",
+      "trades steadily (low volatility)"
      ],
      "flags": []
     },
@@ -2505,7 +2504,7 @@
      ]
     },
     {
-     "rank": 83,
+     "rank": 82,
      "symbol": "NECB",
      "name": "NorthEast Community Bancorp, Inc. - Common Stock",
      "sector": "Financials",
@@ -2519,9 +2518,14 @@
       "low_vol": 1.02
      },
      "reasons": [
-      "in a strong 12-month uptrend"
+      "priced low versus its book value",
+      "trades steadily (low volatility)",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
      ],
-     "flags": []
+     "flags": [
+      "thinly traded"
+     ]
     },
     {
      "rank": 88,
@@ -2711,8 +2715,9 @@
       "low_vol": 0.62
      },
      "reasons": [
-      "in a strong 12-month uptrend",
-      "trades steadily (low volatility)"
+      "strong return on assets",
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend"
      ],
      "flags": []
     },
@@ -3137,7 +3142,7 @@
      "flags": []
     },
     {
-     "rank": 194,
+     "rank": 193,
      "symbol": "CNNE",
      "name": "Cannae Holdings, Inc. Common Stock",
      "sector": "Consumer Discretionary",
@@ -3152,9 +3157,8 @@
      },
      "reasons": [
       "cheap versus its earnings",
-      "generates a lot of free cash for its price",
-      "priced low versus its book value",
-      "in a strong 12-month uptrend"
+      "trades steadily (low volatility)",
+      "buying back its own shares"
      ],
      "flags": []
     },
@@ -3765,8 +3769,9 @@
       "low_vol": 1.84
      },
      "reasons": [
-      "trades steadily (low volatility)",
-      "buying back its own shares"
+      "cheap versus its earnings",
+      "generates a lot of free cash for its price",
+      "trades steadily (low volatility)"
      ],
      "flags": []
     },
@@ -3942,7 +3947,7 @@
      "flags": []
     },
     {
-     "rank": 219,
+     "rank": 218,
      "symbol": "COP",
      "name": "ConocoPhillips Common Stock",
      "sector": "Energy",
@@ -3956,13 +3961,10 @@
       "low_vol": 1.0
      },
      "reasons": [
-      "generates a lot of free cash for its price",
-      "earnings backed by real cash flow",
+      "conservatively financed (low debt)",
       "trades steadily (low volatility)"
      ],
-     "flags": [
-      "heavily indebted"
-     ]
+     "flags": []
     },
     {
      "rank": 223,
@@ -4181,7 +4183,9 @@
       "low_vol": 0.28
      },
      "reasons": [
-      "trades steadily (low volatility)"
+      "strong return on assets",
+      "buying back its own shares",
+      "growing with discipline, not empire-building"
      ],
      "flags": []
     },
@@ -4259,7 +4263,9 @@
       "momentum": -0.46,
       "low_vol": 0.46
      },
-     "reasons": [],
+     "reasons": [
+      "buying back its own shares"
+     ],
      "flags": []
     }
    ]
@@ -4345,10 +4351,14 @@
       "low_vol": 0.7
      },
      "reasons": [
-      "conservatively financed (low debt)"
+      "cheap versus its earnings",
+      "highly profitable on its assets",
+      "strong return on assets",
+      "in a strong 12-month uptrend"
      ],
      "flags": [
-      "thinly traded"
+      "heavily indebted",
+      "earnings not backed by cash flow"
      ]
     },
     {
@@ -4409,8 +4419,9 @@
       "low_vol": 0.92
      },
      "reasons": [
-      "strong return on assets",
-      "conservatively financed (low debt)"
+      "generates a lot of free cash for its price",
+      "earnings backed by real cash flow",
+      "in a strong 12-month uptrend"
      ],
      "flags": []
     },
@@ -4585,7 +4596,7 @@
      "flags": []
     },
     {
-     "rank": 1011,
+     "rank": 1010,
      "symbol": "IMAX",
      "name": "Imax Corporation Common Stock",
      "sector": "Other",
@@ -4599,10 +4610,13 @@
       "low_vol": -0.97
      },
      "reasons": [
-      "trades steadily (low volatility)",
-      "insiders are buying with their own money"
+      "generates a lot of free cash for its price",
+      "growing revenue quickly",
+      "growing with discipline, not empire-building"
      ],
-     "flags": []
+     "flags": [
+      "insiders selling heavily"
+     ]
     },
     {
      "rank": 1049,
@@ -4627,7 +4641,7 @@
      "flags": []
     },
     {
-     "rank": 1076,
+     "rank": 1074,
      "symbol": "ATNI",
      "name": "ATN International, Inc. - Common Stock",
      "sector": "Other",
@@ -4640,9 +4654,7 @@
       "momentum": 1.02,
       "low_vol": -1.19
      },
-     "reasons": [
-      "conservatively financed (low debt)"
-     ],
+     "reasons": [],
      "flags": []
     },
     {
@@ -4660,9 +4672,9 @@
       "low_vol": -0.19
      },
      "reasons": [
+      "cheap versus its earnings",
       "generates a lot of free cash for its price",
       "priced low versus its book value",
-      "highly profitable on its assets",
       "buying back its own shares"
      ],
      "flags": []
@@ -4682,10 +4694,12 @@
       "low_vol": 0.35
      },
      "reasons": [
-      "priced low versus its book value",
-      "conservatively financed (low debt)"
+      "trades steadily (low volatility)",
+      "insiders are buying with their own money"
      ],
-     "flags": []
+     "flags": [
+      "heavily diluting shareholders"
+     ]
     }
    ]
   }
