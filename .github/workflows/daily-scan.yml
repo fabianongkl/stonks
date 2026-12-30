@@ -44,6 +44,10 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # The database is committed in parts (GitHub's 100 MiB file limit).
+      - name: Join the database parts
+        run: python -m screener.dbparts join
+
       - name: Run daily scan
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
@@ -63,7 +67,9 @@ jobs:
         run: |
           git config user.name "screener-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/screener.db journal dashboard \
+          python -m screener.dbparts split
+          git add -A data/db
+          git add journal dashboard \
                   data/cache/sic_map.parquet
           git add -f data/cache/companyfacts_fill.parquet || true
           git commit -m "scan: $(date -u +%F)" || echo "nothing new to commit"

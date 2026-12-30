@@ -99,12 +99,15 @@ screener/
   data/prices.py       Yahoo Finance bulk prices
   factors.py           metric + factor score computation
   db.py                SQLite schema and persistence
+  dbparts.py           stores the database in git as parts, with a checksum
   learning.py          outcome tracking and weight adaptation
   report.py            HTML dashboard + markdown journal
 docs/
   METHODOLOGY.md       what every metric means and the research behind it
   DATA_SOURCES.md      where data comes from, and its honest limitations
-data/screener.db       the permanent record (created on first run)
+data/db/               the permanent record: the SQLite database in 40 MiB parts
+                       (rebuild it with: python -m screener.dbparts join)
+data/screener.db       the working database, rebuilt from data/db/ (not in git)
 dashboard/index.html   the human-friendly output (regenerated every scan)
 journal/               one markdown entry per scan day
 ```

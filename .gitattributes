@@ -1,0 +1,3 @@
+# Database parts are raw bytes: no line-ending conversion, no text diffs.
+data/db/screener.db.* binary
+data/db/manifest.json text eol=lf

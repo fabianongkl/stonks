@@ -36,7 +36,7 @@ GitHub Actions (`.github/workflows/daily-scan.yml`), cron 03:00 UTC Tue-Sat
 about 09:40-11:40 UTC, still before the US open at 14:30 UTC. Steps:
 `run_scan.py` (scan, score, outcomes) -> `track_portfolio.py` (snapshot all
 six books, January and quarterly auto-rotations) -> `run_sp500.py` -> commit
-`data/screener.db`, `journal/`, `dashboard/` -> deploy Pages. A second
+`data/db/`, `journal/`, `dashboard/` -> deploy Pages. A second
 workflow (`deploy-pages.yml`) redeploys Pages on every push.
 **No AI is involved in the daily run**; commentary is rule-generated.
 
@@ -45,6 +45,15 @@ than record a degraded scan: under 60% price coverage, or a scan shrinking
 an existing same-date scan by over 20%. Each scan is labelled by its price
 date (the date most symbols' data ends on) and the panel is cut there. A
 second scan of the same price date archives the first instead of deleting it.
+
+**The database is committed in parts** (since 2026-12-31): GitHub rejects
+files over 100 MiB, and `data/screener.db` was at 89 MiB. The working file is
+no longer in git; `data/db/` holds the same bytes in 40 MiB parts with a
+checksum. `db.connect()` rebuilds the working file after a clone or pull.
+Before running anything in `scripts/` or opening the file directly, run
+`python -m screener.dbparts join`. After changing the database locally, run
+`python -m screener.dbparts split` and commit `data/db/`. Do not switch to a
+compressed file: git would store about 35 MiB of new data every night.
 
 ## Where things stand (2026-11-20 close)
 

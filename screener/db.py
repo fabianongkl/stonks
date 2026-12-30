@@ -13,7 +13,7 @@ from datetime import datetime
 
 import pandas as pd
 
-from . import config, factors
+from . import config, dbparts, factors
 
 SCORE_COLS = [
     "symbol", "name", "exchange", "sector", "reporting_standard",
@@ -91,6 +91,7 @@ CREATE TABLE IF NOT EXISTS weights_history (
 
 
 def connect() -> sqlite3.Connection:
+    dbparts.sync(config.DB_PATH)    # rebuild from the committed parts if older
     conn = sqlite3.connect(config.DB_PATH)
     col_defs = ",\n    ".join(
         f'{c} {"TEXT" if c in TEXT_COLS else "REAL"}'

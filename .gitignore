@@ -6,6 +6,13 @@
 # Two caches ARE kept because they're expensive to rebuild and tiny:
 #   data/cache/sic_map.parquet          (one-time sector map)
 #   data/cache/companyfacts_fill.parquet (per-company fundamentals fallback)
+#
+# The working database is ignored too: it is committed as parts in data/db/
+# (GitHub rejects files over 100 MiB).  See screener/dbparts.py.
+data/screener.db
+data/screener.db-*
+data/screener.db.joining
+data/.screener.db.synced
 data/cache/*
 !data/cache/sic_map.parquet
 !data/cache/companyfacts_fill.parquet
